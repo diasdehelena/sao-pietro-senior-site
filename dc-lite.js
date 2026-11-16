@@ -56,6 +56,7 @@
   }
   function morph(o, n) {
     if (o.nodeType === 3) { if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue; return; }
+    if (o.hasAttribute('data-dc-keep')) return;
     var oa = Array.prototype.slice.call(o.attributes);
     oa.forEach(function (a) { if (!n.hasAttribute(a.name)) o.removeAttribute(a.name); });
     Array.prototype.forEach.call(n.attributes, function (a) { if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value); });
