@@ -2,7 +2,7 @@
    Cole abaixo a URL do feed JSON gerada no Behold (behold.so).
    Enquanto estiver vazia, a grade mostra as fotos provisórias. */
 (function () {
-  var FEED_URL = '';
+  var FEED_URL = 'https://feeds.behold.so/6UM7aGioCREmpe102Zxn';
   var tries = 0;
   function run() {
     var grid = document.querySelector('[data-ig-grid]');
