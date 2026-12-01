@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>São Pietro Sênior — Senior Living de alto padrão</title>
-<meta name="description" content="São Pietro Sênior: senior living de alto padrão do Grupo São Pietro, com residências em Porto Alegre e novas unidades a caminho.">
+<title>São Pietro Sênior — Operadora de Senior Living e Independent Living</title>
+<meta name="description" content="São Pietro Sênior, do Grupo São Pietro: a primeira operadora de Senior Living e Independent Living do Brasil. Operação, gestão e cuidado para empreendimentos de incorporadoras parceiras.">
 <link rel="icon" href="assets/logo-cor-c492cf.png">
 <style>
 @font-face{font-family:'Abuget';src:url('fonts/Abuget.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
@@ -62,6 +62,24 @@ header > div[style*="border-top"]{gap:8px 20px !important;font-size:12px !import
 .sp-nav.is-open{background:rgba(28,42,68,0.78) !important}
 }
 input::placeholder,textarea::placeholder{color:#6A7284}
+h1,h2,h3{text-wrap:balance}
+p,li,blockquote,figcaption{text-wrap:pretty}
+.sp-dd{position:relative}
+.sp-dd-panel{display:none}
+.sp-dd:hover .sp-dd-panel,.sp-dd:focus-within .sp-dd-panel,.sp-dd.is-open .sp-dd-panel{display:block}
+.sp-dd-btn svg{transition:transform .2s ease}
+.sp-dd:hover .sp-dd-btn svg,.sp-dd.is-open .sp-dd-btn svg{transform:rotate(180deg)}
+.sp-nav .sp-dd-item{color:#FFFFFF}
+.sp-nav .sp-dd-item:hover{background:rgba(255,255,255,0.09);color:#FFFFFF}
+.sp-nav .sp-dd-btn:hover{color:#E7DBC6}
+.sp-chip-logo img{mix-blend-mode:multiply}
+@media (max-width: 860px){
+.sp-bars{gap:4px !important}
+.sp-bars .sp-bar-val{font-size:11px !important}
+.sp-bars > .sp-hide-m{display:block !important;visibility:hidden}
+.sp-hide-m{display:none !important}
+.sp-bars > span{font-size:11px !important}
+}
 </style>
 </head>
 <body>
@@ -72,17 +90,33 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 <!-- ============ HERO ============ -->
 <div class="sp-navwrap" style="position: sticky; top: 0; height: 0; z-index: 1000">
   <nav class="sp-nav {{ menuClass }} {{ scrollClass }}" aria-label="Principal" style="position: relative; z-index: 2; margin: 32px auto 0; width: min(1180px, calc(100% - 40px)); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px 12px 30px; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; background: rgba(255,255,255,0.10); backdrop-filter: blur(12px)">
-    <a href="#inicio" style="display: flex; align-items: center">
+    <a href="index.html" style="display: flex; align-items: center" aria-label="São Pietro Sênior — página inicial">
       <img src="assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior" style="height: 46px; width: auto; display: block">
     </a>
-    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-size: 15px; font-weight: 400">
+    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 30px; font-size: 15px; font-weight: 400">
       <a href="quem-somos.html">Quem somos</a>
-      <a href="residencias.html">Residências</a>
-      <a href="cuidado.html">Cuidado</a>
-      <a href="experiencias.html">Experiências</a>
-      <a href="duvidas.html">Dúvidas</a>
+      <a href="parcerias.html">Parcerias</a>
+      <div class="sp-dd {{ subClass }}">
+        <button type="button" class="sp-dd-btn" onClick="{{ toggleSub }}" aria-expanded="{{ subExpanded }}" aria-haspopup="true" style="background: transparent; border: 0; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 400; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; padding: 0; min-height: 44px">Produtos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="sp-dd-panel" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 16px; z-index: 5; white-space: normal">
+          <div style="width: 330px; box-sizing: border-box; background: rgba(28,42,68,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 26px; padding: 10px; box-shadow: 0 18px 40px rgba(14,22,38,0.28); display: flex; flex-direction: column; gap: 2px">
+            <a href="residencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Residências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Moinhos de Vento, Três Figueiras e as próximas unidades</span>
+            </a>
+            <a href="operacao.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Operação</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Gestão, cuidado e a estrutura que sustenta cada residência</span>
+            </a>
+            <a href="experiencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Experiências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">A rotina, a convivência e o bem-estar dos moradores</span>
+            </a>
+          </div>
+        </div>
+      </div>
     </div>
-    <a href="agendar-visita.html" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">AGENDAR VISITA</a>
+    <a href="parcerias.html#contato" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">SEJA PARCEIRO</a>
     <button type="button" class="sp-burger" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
       <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -94,404 +128,240 @@ input::placeholder,textarea::placeholder{color:#6A7284}
     <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
       <div class="sp-mobile" style="flex-basis: 100%; flex-direction: column; padding: 14px 12px 12px 0">
         <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="quem-somos.html">Quem somos</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="residencias.html">Residências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="cuidado.html">Cuidado</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="experiencias.html">Experiências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="duvidas.html">Dúvidas</a>
-        <a href="agendar-visita.html" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">AGENDAR VISITA</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="parcerias.html">Parcerias</a>
+        <p style="margin: 0; padding: 15px 4px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">PRODUTOS</p>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="residencias.html">Residências</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="operacao.html">Operação</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="experiencias.html">Experiências</a>
+        <a href="parcerias.html#contato" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">SEJA PARCEIRO</a>
+        <a href="agendar-visita.html" style="margin-top: 8px; display: flex; justify-content: center; align-items: center; min-height: 48px; font-size: 14px">Quero visitar uma residência</a>
       </div>
     </sc-if>
   </nav>
 </div>
 <header id="inicio" style="position: relative; min-height: 860px; display: flex; flex-direction: column; color: #FFFFFF; overflow: hidden">
   <img src="assets/rooftop-e36eab.jpg" alt="Moradores conversando no rooftop ao pôr do sol" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
-  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,22,38,0.66) 0%, rgba(14,22,38,0.40) 45%, rgba(14,22,38,0.80) 100%)"></div>
-
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,22,38,0.70) 0%, rgba(14,22,38,0.46) 45%, rgba(14,22,38,0.84) 100%)"></div>
 
   <div class="sp-nav-spacer" aria-hidden="true"></div>
 
   <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 80px 24px 40px">
-    <p style="margin: 0 0 30px; font-size: 13px; letter-spacing: 0.26em; font-weight: 500; color: #E7DBC6">A PRIMEIRA OPERADORA DE SENIOR LIVING DE ALTO PADRÃO DO BRASIL</p>
+    <p style="margin: 0 0 30px; font-size: 13px; letter-spacing: 0.26em; font-weight: 500; color: #E7DBC6; max-width: 820px; line-height: 1.7">A PRIMEIRA OPERADORA DE SENIOR LIVING E INDEPENDENT LIVING DO BRASIL</p>
     <h1 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(76px, 10vw, 144px); line-height: 1; max-width: 1100px">Longevidade com propósito</h1>
-    <p style="margin: 34px 0 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.6; font-weight: 300; max-width: 700px">Residências com hospitalidade 5 estrelas e o cuidado integral do Grupo São Pietro. A independência que você deseja, com o cuidado que sua família confia.</p>
+    <p style="margin: 34px 0 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.6; font-weight: 300; max-width: 760px">Operamos residências de alto padrão para o público sênior em parceria com incorporadoras que acreditam nesse modelo. A incorporadora constrói o ativo. Nós levamos a gestão, o cuidado e a hospitalidade do Grupo São Pietro.</p>
     <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 44px">
-      <a href="#unidades" class="sp-btn" style="background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 17px 36px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">CONHEÇA AS RESIDÊNCIAS</a>
-      <a href="#contato" class="sp-btn" style="border: 1px solid #E7DBC6; color: #FFFFFF; text-decoration: none; padding: 16px 34px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; background: rgba(255,255,255,0.06); backdrop-filter: blur(6px)">FALAR COM UM CONSULTOR</a>
+      <a href="parcerias.html#contato" class="sp-btn" style="background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 17px 36px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">SEJA UM PARCEIRO</a>
+      <a href="parcerias.html#modelo" class="sp-btn" style="border: 1px solid #E7DBC6; color: #FFFFFF; text-decoration: none; padding: 16px 34px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; background: rgba(255,255,255,0.06); backdrop-filter: blur(6px)">CONHEÇA O MODELO</a>
     </div>
   </div>
 
   <div style="position: relative; z-index: 2; border-top: 1px solid rgba(255,255,255,0.25); display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 48px; padding: 24px 24px 28px; font-size: 13px; letter-spacing: 0.14em; color: #E7DBC6">
-    <span>TRÊS FIGUEIRAS</span><span aria-hidden="true">·</span>
-    <span>MOINHOS DE VENTO</span><span aria-hidden="true">·</span>
-    <span>ATRIUM CANELA</span><span aria-hidden="true">·</span>
-    <span>ATRIUM CAMBORIÚ</span>
+    <span>2 RESIDÊNCIAS EM OPERAÇÃO</span><span aria-hidden="true">·</span>
+    <span>4 EMPREENDIMENTOS EM LANÇAMENTO</span><span aria-hidden="true">·</span>
+    <span>EXPANSÃO NO SUL, SUDESTE E URUGUAI</span>
   </div>
 </header>
 
-<!-- ============ QUEM SOMOS ============ -->
-<section id="quem-somos" style="padding: 130px 24px 120px">
+<!-- ============ RESULTADOS ============ -->
+<section id="resultados" style="padding: 130px 24px 120px">
   <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
     <div style="flex: 1 1 380px">
-      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">QUEM SOMOS</p>
-      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6vw, 88px); line-height: 1.02">Ressignificar a forma de envelhecer</h2>
+      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">RESULTADOS</p>
+      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6vw, 88px); line-height: 1.02">Mais do que uma tendência, um resultado</h2>
     </div>
     <div style="flex: 1 1 460px; font-size: 18px; line-height: 1.7">
-      <p style="margin: 0 0 22px">O São Pietro Sênior faz parte do Grupo São Pietro e foi a primeira operadora de Senior Living de alto padrão do país. Nosso propósito é colocar a pessoa no centro de tudo e transformar o tempo em qualidade de vida, autonomia e sentido.</p>
-      <p style="margin: 0">Reunimos em um só lugar moradia de alto padrão, hotelaria, segurança, saúde e convivência, com protocolos e equipes especializadas alinhados às melhores práticas internacionais e à cultura brasileira. Porque longevidade não é apenas viver mais: é viver com propósito.</p>
+      <p style="margin: 0 0 22px">Fomos os primeiros a operar Senior Living de alto padrão no Brasil e hoje temos números que mostram a força do modelo. Na residência Três Figueiras, a ocupação chegou perto de 90% em apenas sete meses de operação.</p>
+      <p style="margin: 0">São indicadores que reforçam a solidez e a atratividade do segmento sênior e mostram que estamos entregando o que prometemos para moradores, famílias, incorporadoras e investidores.</p>
     </div>
   </div>
 
-  <div style="max-width: 1240px; margin: 88px auto 0; background: #2A3B5C; border-radius: 36px; padding: 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px">
-    <div style="flex: 1 1 240px; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
-      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">1ª</p>
-      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">operadora de Senior Living</strong> de alto padrão do Brasil</p>
+  <div style="max-width: 1240px; margin: 80px auto 0; background: #2A3B5C; border-radius: 36px; padding: 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px">
+    <div style="flex: 1 1 200px; box-sizing: border-box; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
+      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">~90%</p>
+      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">de ocupação em 7 meses</strong> de operação na residência Três Figueiras</p>
     </div>
-    <div style="flex: 1 1 240px; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
-      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">2</p>
-      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">residências em operação</strong> em Porto Alegre</p>
+    <div style="flex: 1 1 200px; box-sizing: border-box; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
+      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">+20%</p>
+      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">de resultado operacional líquido</strong> mensal</p>
     </div>
-    <div style="flex: 1 1 240px; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
-      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">9</p>
-      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">novos destinos</strong> no plano de expansão, do RS a Minas Gerais</p>
+    <div style="flex: 1 1 200px; box-sizing: border-box; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
+      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">+0,8%</p>
+      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">ao mês de retorno</strong> sobre o investimento</p>
     </div>
-    <div style="flex: 1 1 240px; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
-      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">24h</p>
-      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">enfermagem e cuidado assistencial</strong> em todas as residências</p>
+    <div style="flex: 1 1 200px; box-sizing: border-box; background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 30px 28px">
+      <p style="margin: 0; font-weight: 300; font-size: 54px; line-height: 1; color: #E7DBC6">102</p>
+      <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.55"><strong style="font-weight: 500">residentes em junho de 2026</strong>, 52% a mais que em novembro de 2025</p>
     </div>
+    <figure style="flex: 1 1 100%; margin: 8px 0 0; background: #1C2A44; color: #FFFFFF; border-radius: 26px; padding: 40px 40px 34px; box-sizing: border-box">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 32px; margin-bottom: 8px">
+        <figcaption style="font-size: 22px; font-weight: 500; color: #E7DBC6">Evolução de residentes 2025/26</figcaption>
+        <span style="font-size: 14px; color: rgba(255,255,255,0.7)">Residência Três Figueiras · número de residentes por mês</span>
+      </div>
+      <div role="img" aria-label="Gráfico de barras: residentes por mês. Novembro de 2025, 67. Dezembro, 77. Janeiro de 2026, 84. Fevereiro, 83. Março, 83. Abril, 88. Maio, 96. Junho, 102."><div aria-hidden="true"><div class="sp-bars" style="display: flex; align-items: flex-end; gap: 10px; height: 240px; border-bottom: 1px solid rgba(231,219,198,0.4); padding-top: 28px; box-sizing: content-box"><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">67</span><div style="width: 100%; max-width: 64px; height: 65.7%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">77</span><div style="width: 100%; max-width: 64px; height: 75.5%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">84</span><div style="width: 100%; max-width: 64px; height: 82.4%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">83</span><div style="width: 100%; max-width: 64px; height: 81.4%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">83</span><div style="width: 100%; max-width: 64px; height: 81.4%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">88</span><div style="width: 100%; max-width: 64px; height: 86.3%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">96</span><div style="width: 100%; max-width: 64px; height: 94.1%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #E7DBC6; margin-bottom: 8px; white-space: nowrap">102</span><div style="width: 100%; max-width: 64px; height: 100.0%; background: #E7DBC6; border-radius: 10px 10px 3px 3px"></div></div></div><div class="sp-bars" style="display: flex; gap: 10px; margin-top: 10px"><span class="sp-hide-m" style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">nov/25</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">dez/25</span><span class="sp-hide-m" style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">jan/26</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">fev/26</span><span class="sp-hide-m" style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">mar/26</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">abr/26</span><span class="sp-hide-m" style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">mai/26</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.75); white-space: nowrap; overflow: visible">jun/26</span></div></div></div>
+    </figure>
   </div>
+  <p style="max-width: 1240px; margin: 18px auto 0; font-size: 13px; line-height: 1.6; color: #4B5468">Indicadores das operações São Pietro Sênior. Resultados passados não garantem resultados futuros.</p>
 </section>
 
-<!-- ============ UNIDADES ============ -->
-<section id="unidades" style="padding: 40px 24px 130px">
-  <div style="max-width: 900px; margin: 0 auto 72px; text-align: center">
-    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">ONDE ESTAMOS</p>
-    <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(60px, 6.6vw, 96px); line-height: 1">Nossas residências</h2>
-    <p style="margin: 26px auto 0; max-width: 720px; font-size: 18px; line-height: 1.65">Cada residência tem arquitetura e personalidade próprias. Em todas, o mesmo padrão de hospitalidade e o mesmo cuidado São Pietro.</p>
-  </div>
-
-  <!-- Moinhos de Vento -->
-  <article style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
-    <div style="flex: 1 1 520px; min-height: 520px; border-radius: 32px; overflow: hidden; position: relative">
-      <img src="assets/fachada-b8e222.jpg" alt="Fachada da residência Moinhos de Vento: casarão modernista restaurado e edifício contemporâneo" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-      <span style="position: absolute; top: 24px; left: 24px; background: rgba(28,42,68,0.55); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.3); color: #FFFFFF; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; padding: 9px 16px; border-radius: 999px">EM OPERAÇÃO</span>
-    </div>
-    <div style="flex: 1 1 440px; background: #F5F0E7; border-radius: 32px; padding: 52px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
-      <div>
-        <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">PORTO ALEGRE · RS</p>
-        <h3 style="margin: 0; font-weight: 500; font-size: 32px; line-height: 1.15">São Pietro Sênior Moinhos de Vento</h3>
-      </div>
-      <p style="margin: 0; font-size: 17px; line-height: 1.65">Na esquina da Rua Gonçalo de Carvalho, a rua mais bonita do mundo, com a Pinheiro Machado. Arquitetura do Studio Ronaldo Rezende, que restaurou um casarão modernista e o integrou a um edifício contemporâneo, com rooftop voltado ao pôr do sol do Guaíba.</p>
-      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Suítes de 24 a 52 m²</li>
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Ala Memory Care</li>
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Ao lado do Hospital Moinhos de Vento</li>
-      </ul>
-      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B5468">R. Gonçalo de Carvalho, 347 — Moinhos de Vento</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
-        <a href="residencias.html#moinhos" class="sp-btn" style="background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 28px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">CONHECER A RESIDÊNCIA</a>
-        <a href="#contato" style="padding: 15px 8px; font-size: 14px; font-weight: 500">Agendar visita →</a>
-      </div>
-    </div>
-  </article>
-
-  <!-- Três Figueiras -->
-  <article style="max-width: 1240px; margin: 24px auto 0; display: flex; flex-wrap: wrap-reverse; gap: 24px; align-items: stretch">
-    <div style="flex: 1 1 440px; background: #F5F0E7; border-radius: 32px; padding: 52px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
-      <div>
-        <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">PORTO ALEGRE · RS</p>
-        <h3 style="margin: 0; font-weight: 500; font-size: 32px; line-height: 1.15">São Pietro Sênior Três Figueiras</h3>
-      </div>
-      <p style="margin: 0; font-size: 17px; line-height: 1.65">O primeiro residencial sênior de alto padrão do Brasil, aberto em 2024 em um dos bairros mais arborizados e tranquilos da capital. Os jardins, assinados pelo paisagista Fernando Thunm, seguem o conceito internacional de Healing Gardens: espaços verdes pensados para acolher e fazer bem.</p>
-      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Pioneiro no Brasil</li>
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Jardins terapêuticos</li>
-        <li style="border: 1px solid #D9CFBD; border-radius: 999px; padding: 8px 14px; font-size: 14px">Rooftop com jardim e vista</li>
-      </ul>
-      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B5468">R. Carlos Huber, 173 — Três Figueiras</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
-        <a href="residencias.html#tres-figueiras" class="sp-btn" style="background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 28px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">CONHECER A RESIDÊNCIA</a>
-        <a href="#contato" style="padding: 15px 8px; font-size: 14px; font-weight: 500">Agendar visita →</a>
-      </div>
-    </div>
-    <div style="flex: 1 1 520px; min-height: 520px; border-radius: 32px; overflow: hidden; position: relative">
-      <img src="assets/rooftop-tf-aff3f1.jpg" alt="Rooftop da residência Três Figueiras, com jardim, horta e vista para a cidade" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% center">
-      <span style="position: absolute; top: 24px; left: 24px; background: rgba(28,42,68,0.55); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.3); color: #FFFFFF; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; padding: 9px 16px; border-radius: 999px">EM OPERAÇÃO</span>
-    </div>
-  </article>
-
-  <!-- Próximas -->
-  <div style="max-width: 1240px; margin: 24px auto 0; display: flex; flex-wrap: wrap; gap: 24px">
-    <article style="flex: 1 1 420px; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-      <div style="height: 320px; position: relative">
-        <img src="assets/atrium-canela-e3ee54.jpg" alt="Perspectiva da fachada do Atrium Canela ao entardecer" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block">
-        <span style="position: absolute; top: 22px; left: 22px; background: rgba(28,42,68,0.55); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.3); color: #FFFFFF; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; padding: 9px 16px; border-radius: 999px">EM CONSTRUÇÃO</span>
-        <span style="position: absolute; bottom: 16px; right: 20px; color: rgba(255,255,255,0.85); font-size: 11px; letter-spacing: 0.1em">IMAGEM ILUSTRATIVA</span>
-      </div>
-      <div style="padding: 40px 44px 44px; display: flex; flex-direction: column; gap: 16px; flex: 1">
-        <p style="margin: 0; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">CANELA · SERRA GAÚCHA</p>
-        <h3 style="margin: 0; font-weight: 500; font-size: 28px; line-height: 1.15">Atrium Canela</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.65">Integrado ao Serra Life, bairro planejado de saúde entre Gramado e Canela, o Atrium leva o modelo São Pietro Sênior para a serra, com 171 unidades.</p>
-        <a href="#contato" style="margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500">Quero receber novidades →</a>
-      </div>
-    </article>
-    <article style="flex: 1 1 420px; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-      <div style="height: 320px; position: relative; background: #1C2A44; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: #E7DBC6; text-align: center">
-        <span style="font-family: 'Abuget', cursive; font-size: 84px; line-height: 1">Em breve</span>
-        <span style="font-size: 12px; letter-spacing: 0.3em; font-weight: 500">LITORAL CATARINENSE</span>
-        <span style="position: absolute; top: 22px; left: 22px; border: 1px solid rgba(231,219,198,0.6); color: #E7DBC6; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; padding: 9px 16px; border-radius: 999px">LANÇAMENTO EM BREVE</span>
-      </div>
-      <div style="padding: 40px 44px 44px; display: flex; flex-direction: column; gap: 16px; flex: 1">
-        <p style="margin: 0; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">CAMBORIÚ · SANTA CATARINA</p>
-        <h3 style="margin: 0; font-weight: 500; font-size: 28px; line-height: 1.15">Atrium Camboriú</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.65">A próxima residência Atrium chega ao litoral catarinense. Cadastre-se para conhecer o projeto em primeira mão.</p>
-        <a href="#contato" style="margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 500">Cadastrar interesse →</a>
-      </div>
-    </article>
-  </div>
-
-  <!-- Expansão -->
-  <div class="sp-dark" style="max-width: 1240px; margin: 24px auto 0; background: #1C2A44; color: #E7DBC6; border-radius: 32px; padding: 44px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 28px 56px">
-    <div style="flex: 1 1 280px">
-      <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">EM EXPANSÃO</p>
-      <h3 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: 52px; line-height: 1">Em breve, mais perto</h3>
-    </div>
-    <ul style="flex: 2 1 520px; margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px">
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Curitiba</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Passo Fundo</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Litoral Norte do RS</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Palhoça</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Florianópolis</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">São Paulo</li>
-      <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 10px 18px; font-size: 15px">Minas Gerais</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ NÍVEIS DE CUIDADO ============ -->
-<section id="cuidado" style="background: #1C2A44; color: #FFFFFF; padding: 130px 24px 140px">
-  <div style="max-width: 980px; margin: 0 auto 90px; text-align: center">
-    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">UM ÚNICO PADRÃO DE EXCELÊNCIA</p>
-    <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(60px, 7vw, 104px); line-height: 1; color: #E7DBC6">Três níveis de cuidado</h2>
-    <p style="margin: 28px auto 0; max-width: 760px; font-size: 18px; line-height: 1.65; font-weight: 300">Nossas residências acolhem o morador em qualquer momento da sua trajetória, preservando a autonomia e oferecendo apoio onde ele é necessário.</p>
-  </div>
-
-  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
-    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center">
-      <div style="flex: 1 1 380px; padding: 0 12px">
-        <p style="margin: 0 0 14px; font-size: 15px; font-weight: 300; letter-spacing: 0.2em; color: #E7DBC6">01</p>
-        <h3 style="margin: 0; font-weight: 400; font-size: 36px; line-height: 1.15">Morador Independente</h3>
-        <p style="margin: 22px 0 32px; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 480px">Para quem quer aproveitar a maturidade com socialização, segurança, serviços de hotelaria 5 estrelas e a conveniência de morar em uma localização privilegiada.</p>
-        <a href="#contato" class="sp-btn" style="display: inline-block; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 15px 40px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">AGENDAR VISITA</a>
-      </div>
-      <div style="flex: 1.3 1 520px; height: 460px; border-radius: 32px; overflow: hidden">
-        <img src="assets/convivencia-1d3c4c.jpg" alt="Moradores conversando na sala de convivência" style="width: 100%; height: 100%; object-fit: cover">
-      </div>
-    </div>
-
-    <div style="display: flex; flex-wrap: wrap-reverse; gap: 32px 64px; align-items: center">
-      <div style="flex: 1.3 1 520px; height: 460px; border-radius: 32px; overflow: hidden">
-        <img src="assets/atelier-pintura-1de1e0.jpg" alt="Moradoras pintando aquarelas no ateliê" style="width: 100%; height: 100%; object-fit: cover">
-      </div>
-      <div style="flex: 1 1 380px; padding: 0 12px">
-        <p style="margin: 0 0 14px; font-size: 15px; font-weight: 300; letter-spacing: 0.2em; color: #E7DBC6">02</p>
-        <h3 style="margin: 0; font-weight: 400; font-size: 36px; line-height: 1.15">Assistência específica</h3>
-        <p style="margin: 22px 0 32px; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 480px">Para moradores que preservam sua autonomia, mas precisam de apoio em tarefas da rotina ou de acompanhamento em terapias e cuidados de saúde diários.</p>
-        <a href="#contato" class="sp-btn" style="display: inline-block; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 15px 40px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">AGENDAR VISITA</a>
-      </div>
-    </div>
-
-    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center">
-      <div style="flex: 1 1 380px; padding: 0 12px">
-        <p style="margin: 0 0 14px; font-size: 15px; font-weight: 300; letter-spacing: 0.2em; color: #E7DBC6">03</p>
-        <h3 style="margin: 0; font-weight: 400; font-size: 36px; line-height: 1.15">Cuidados integrais</h3>
-        <p style="margin: 22px 0 32px; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 480px">Para moradores que demandam atenção 24h. Equipe médica e de enfermagem dedicada, com protocolo São Pietro e gestão técnica em todos os momentos do dia.</p>
-        <a href="#contato" class="sp-btn" style="display: inline-block; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 15px 40px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">AGENDAR VISITA</a>
-      </div>
-      <div style="flex: 1.3 1 520px; height: 460px; border-radius: 32px; overflow: hidden">
-        <img src="assets/enfermagem-444f85.jpg" alt="Enfermeira acompanhando morador pelo corredor" style="width: 100%; height: 100%; object-fit: cover">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CUIDADO CLÍNICO ============ -->
-<section style="padding: 130px 24px 60px">
-  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
-    <div style="flex: 1 1 460px; background: #F5F0E7; border-radius: 32px; padding: 56px 52px; box-sizing: border-box">
-      <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">SAÚDE</p>
-      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(54px, 5.4vw, 78px); line-height: 1.02">Cuidado clínico residente</h2>
-      <p style="margin: 24px 0 26px; font-size: 18px; line-height: 1.6; font-weight: 500">Equipes médicas e de enfermagem dentro de casa, para uma vida com mais segurança e tranquilidade para o morador e para a família.</p>
-      <ul style="margin: 0 0 36px; padding-left: 20px; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; gap: 10px">
-        <li>Consultório médico e sala de estabilização para urgências</li>
-        <li><strong style="font-weight: 500">Avaliação geriátrica contínua</strong></li>
-        <li>Cuidado assistencial e enfermagem 24h</li>
-        <li><strong style="font-weight: 500">Equipe multidisciplinar:</strong> nutricionista, psicólogo, fonoaudiólogo, fisioterapeuta e educador físico</li>
-        <li>Sensores de queda e botão de emergência nas suítes</li>
-        <li><strong style="font-weight: 500">Prontuário único com IA e telemedicina</strong></li>
-        <li>Proximidade com hospitais de referência</li>
-      </ul>
-      <a href="#contato" class="sp-btn" style="display: inline-block; background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 36px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">SAIBA MAIS</a>
-    </div>
-    <div style="flex: 1 1 460px; min-height: 560px; border-radius: 32px; overflow: hidden; position: relative">
-      <img src="assets/clinico-d9103e.jpg" alt="Morador sentado na cama de sua suíte iluminada" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-    </div>
-  </div>
-
-  <div style="max-width: 1240px; margin: 24px auto 0; display: flex; flex-wrap: wrap; gap: 24px">
-    <article style="flex: 1 1 460px; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-      <div style="height: 380px; position: relative">
-        <img src="assets/memory-2fe05a.jpg" alt="Corredor da Ala Memory Care com sinalização ilustrada" style="width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
-        <span style="position: absolute; top: 22px; left: 22px; background: rgba(28,42,68,0.55); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.3); color: #FFFFFF; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; padding: 9px 16px; border-radius: 999px">EXCLUSIVO MOINHOS DE VENTO</span>
-      </div>
-      <div style="padding: 44px 48px 48px; display: flex; flex-direction: column; gap: 18px; flex: 1">
-        <h3 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: 60px; line-height: 1">Ala Memory Care</h3>
-        <p style="margin: 0; font-size: 17px; line-height: 1.6; font-weight: 500">Exclusiva da residência Moinhos de Vento, é o primeiro espaço Memory Care do Sul do Brasil, voltado a sêniores com alterações neurológicas como o Alzheimer. Um andar planejado com proteção especial e estímulos diários que preservam a identidade de cada morador com dignidade.</p>
-        <ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; gap: 8px">
-          <li>Andar exclusivo com acesso protegido e monitorado</li>
-          <li>Equipe especializada em cuidado cognitivo, com suporte às famílias</li>
-          <li>Ambiente projetado para reduzir a ansiedade e a desorientação</li>
-        </ul>
-        <a href="#contato" class="sp-btn" style="align-self: flex-start; margin-top: auto; background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 36px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">SAIBA MAIS</a>
-      </div>
-    </article>
-    <article style="flex: 1 1 460px; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-      <div style="height: 380px">
-        <img src="assets/recuperacao-135bb0.jpg" alt="Suíte com cama, frigobar e porta de vidro para a varanda" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
-      </div>
-      <div style="padding: 44px 48px 48px; display: flex; flex-direction: column; gap: 18px; flex: 1">
-        <h3 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: 60px; line-height: 1">Recuperação e estadias</h3>
-        <p style="margin: 0; font-size: 17px; line-height: 1.6; font-weight: 500">O lugar ideal para se recuperar após uma cirurgia: equipe clínica residente, enfermagem 24h e o conforto de uma suíte premium durante todo o período de reabilitação.</p>
-        <ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; gap: 8px">
-          <li>Recuperação pós-operatória com acompanhamento clínico</li>
-          <li>Day Use para quem quer viver a rotina sem mudar de casa</li>
-          <li>Estadia temporária, ideal para períodos de férias da família</li>
-        </ul>
-        <a href="#contato" class="sp-btn" style="align-self: flex-start; margin-top: auto; background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 36px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">SAIBA MAIS</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ============ EXPERIÊNCIAS ============ -->
-<section id="experiencias" style="padding: 100px 0 0">
-  <div style="max-width: 980px; margin: 0 auto 64px; padding: 0 24px; text-align: center">
-    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">EXPERIÊNCIAS</p>
-    <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(60px, 7vw, 100px); line-height: 1">Uma rotina cheia de vida</h2>
-    <p style="margin: 26px auto 0; max-width: 720px; font-size: 18px; line-height: 1.65">Espaços feitos para o convívio entre moradores e visitantes, com o melhor da arquitetura, em meio à natureza e nos bairros mais valorizados de cada cidade.</p>
-  </div>
-
-  <div style="position: relative; overflow: hidden; padding: 90px 24px 100px">
-    <img src="assets/cinema-c663de.jpg" alt="" aria-hidden="true" style="position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(22px) saturate(0.7)">
-    <div style="position: absolute; inset: 0; background: rgba(28,42,68,0.5)"></div>
-    <div class="sp-marquee" style="position: relative; overflow: hidden; margin: 0 -24px">
-      <div class="sp-track" style="display: flex; width: max-content">
-        <div style="display: flex; gap: 24px; padding-right: 24px">
-        <sc-for list="{{ gallery }}" as="g" hint-placeholder-count="8">
-          <figure style="flex: none; width: 440px; max-width: 78vw; margin: 0">
-            <img src="{{ g.src }}" alt="{{ g.alt }}" style="width: 100%; height: 320px; object-fit: cover; border-radius: 24px; display: block">
-            <figcaption style="margin-top: 14px; text-align: center; color: #FFFFFF; font-size: 17px">{{ g.label }}</figcaption>
-          </figure>
-        </sc-for>
-        </div>
-        <div aria-hidden="true" style="display: flex; gap: 24px; padding-right: 24px">
-        <sc-for list="{{ gallery }}" as="g" hint-placeholder-count="8">
-          <figure style="flex: none; width: 440px; max-width: 78vw; margin: 0">
-            <img src="{{ g.src }}" alt="" style="width: 100%; height: 320px; object-fit: cover; border-radius: 24px; display: block">
-            <figcaption style="margin-top: 14px; text-align: center; color: #FFFFFF; font-size: 17px">{{ g.label }}</figcaption>
-          </figure>
-        </sc-for>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div style="max-width: 1240px; margin: 0 auto; padding: 24px 24px 0; display: flex; flex-wrap: wrap; gap: 24px">
-    <div style="flex: 1 1 420px; background: #E7DBC6; border-radius: 32px; padding: 48px; box-sizing: border-box">
-      <h3 style="margin: 0 0 14px; font-weight: 500; font-size: 28px; line-height: 1.15">Estilo de vida dinâmico</h3>
-      <p style="margin: 0 0 24px; font-size: 17px; line-height: 1.6">Atividades diárias de recreação, bem-estar e entretenimento, sempre respeitando o ritmo e as preferências de cada morador.</p>
-      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Pet terapia</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Musicoterapia</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Torneios de bocha</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Cultivo de horta</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Passeios externos</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Eventos sociais e culturais</li>
-      </ul>
-    </div>
-    <div style="flex: 1 1 420px; background: #E7DBC6; border-radius: 32px; padding: 48px; box-sizing: border-box">
-      <h3 style="margin: 0 0 14px; font-weight: 500; font-size: 28px; line-height: 1.15">Estímulo cognitivo e cultural</h3>
-      <p style="margin: 0 0 24px; font-size: 17px; line-height: 1.6">Para continuar aprendendo de forma leve e prazerosa, com cursos regulares da São Pietro Sênior Academy, em parceria com a Ciclos+.</p>
-      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">São Pietro Sênior Academy</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Oficinas literárias</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Aulas de piano</li>
-        <li style="background: #FFFFFF; border-radius: 999px; padding: 9px 16px; font-size: 15px">Clube do livro</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DIFERENCIAIS ============ -->
-<section style="padding: 130px 24px 120px">
+<!-- ============ MERCADO ============ -->
+<section id="mercado" style="background: #F5F0E7; padding: 130px 24px">
   <div style="max-width: 1240px; margin: 0 auto">
-    <div style="display: flex; flex-wrap: wrap; gap: 24px 80px; align-items: flex-end; margin-bottom: 64px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-end; margin-bottom: 64px">
       <div style="flex: 1 1 460px">
-        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">DIFERENCIAIS</p>
-        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6vw, 88px); line-height: 1">Estrutura de hotel</h2>
+        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">MERCADO</p>
+        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6vw, 88px); line-height: 1">Uma demanda que só cresce</h2>
       </div>
-      <p style="flex: 1 1 360px; margin: 0; font-size: 18px; line-height: 1.65">Com cuidados clínicos de excelência. O que você encontra em todas as residências São Pietro Sênior.</p>
+      <p style="flex: 1 1 420px; margin: 0; font-size: 18px; line-height: 1.7">O Brasil envelhece rápido, e o público sênior concentra cada vez mais renda e desejo de autonomia. Mais do que crescer em número, ele amplia sua capacidade de consumo e sua busca por qualidade de vida.</p>
     </div>
-    <div style="display: flex; flex-wrap: wrap; border-top: 1px solid #E2DACB">
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Cuidado especializado 24h</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Atenção e cuidados especializados durante o dia inteiro.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px">
+      <figure style="flex: 1 1 460px; margin: 0; background: #FFFFFF; border-radius: 32px; padding: 44px 44px 36px; box-sizing: border-box">
+        <figcaption>
+          <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">ENVELHECIMENTO</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 500">A proporção de pessoas com 60 anos ou mais quase dobrou entre 2000 e 2023</p>
+        </figcaption>
+        <div role="img" aria-label="Gráfico de barras: pessoas com 60 anos ou mais na população brasileira. 8,7% em 2000, 15,6% em 2023 e 37,8% projetados para 2070." style="margin-top: 20px"><div aria-hidden="true"><div class="sp-bars" style="display: flex; align-items: flex-end; gap: 10px; height: 230px; border-bottom: 1px solid #CDBFA5; padding-top: 28px; box-sizing: content-box"><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">8,7%</span><div style="width: 100%; max-width: 64px; height: 23.0%; background: #3B4E73; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">15,6%</span><div style="width: 100%; max-width: 64px; height: 41.3%; background: #3B4E73; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">37,8%</span><div style="width: 100%; max-width: 64px; height: 100.0%; background: repeating-linear-gradient(135deg, #3B4E73 0 6px, transparent 6px 11px); border: 1.5px solid #1C2A44; box-sizing: border-box; border-radius: 10px 10px 3px 3px"></div></div></div><div class="sp-bars" style="display: flex; gap: 10px; margin-top: 10px"><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2000</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2023</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2070*</span></div></div></div>
+        <p style="margin: 22px 0 0; font-size: 13px; line-height: 1.6; color: #4B5468">Percentual da população brasileira com 60 anos ou mais. *Projeção. Fonte: IBGE, Projeções da População.</p>
+      </figure>
+      <figure style="flex: 1 1 460px; margin: 0; background: #FFFFFF; border-radius: 32px; padding: 44px 44px 36px; box-sizing: border-box">
+        <figcaption>
+          <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">ECONOMIA PRATEADA</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 500">O consumo do público sênior deve mais que dobrar até 2044</p>
+        </figcaption>
+        <div role="img" aria-label="Gráfico de barras: a economia prateada movimenta 1,8 trilhão de reais ao ano e deve chegar a 3,8 trilhões em 2044." style="margin-top: 20px"><div aria-hidden="true"><div class="sp-bars" style="display: flex; align-items: flex-end; gap: 10px; height: 230px; border-bottom: 1px solid #CDBFA5; padding-top: 28px; box-sizing: content-box"><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">R$ 1,8 tri</span><div style="width: 100%; max-width: 64px; height: 47.4%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">R$ 3,8 tri</span><div style="width: 100%; max-width: 64px; height: 100.0%; background: repeating-linear-gradient(135deg, #B9A57E 0 6px, transparent 6px 11px); border: 1.5px solid #1C2A44; box-sizing: border-box; border-radius: 10px 10px 3px 3px"></div></div></div><div class="sp-bars" style="display: flex; gap: 10px; margin-top: 10px"><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">Hoje</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2044*</span></div></div></div>
+        <p style="margin: 22px 0 0; font-size: 13px; line-height: 1.6; color: #4B5468">Valor movimentado por ano pela economia prateada. *Projeção. Fonte: Instituto Locomotiva.</p>
+      </figure>
+    </div>
+    <div style="margin-top: 40px; display: flex; justify-content: center">
+      <a href="quem-somos.html#mercado" class="sp-btn" style="background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 32px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">ENTENDA O MERCADO</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODELO ============ -->
+<section id="modelo" style="padding: 130px 24px 120px">
+  <div style="max-width: 980px; margin: 0 auto 64px; text-align: center">
+    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">MODELO DE NEGÓCIO</p>
+    <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6.6vw, 96px); line-height: 1">Cada um faz o que faz de melhor</h2>
+    <p style="margin: 26px auto 0; max-width: 760px; font-size: 18px; line-height: 1.65">O ativo imobiliário fica separado da operação. A incorporadora concebe e entrega o empreendimento. A São Pietro Sênior assume a gestão, o serviço e a experiência dos moradores.</p>
+  </div>
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+    <article style="flex: 1 1 380px; background: #F5F0E7; border-radius: 32px; padding: 48px 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg>
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">INCORPORADORA</p>
+      <h3 style="margin: 0; font-size: 30px; font-weight: 500; line-height: 1.15">Ativo imobiliário</h3>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65">Concepção do projeto, construção do empreendimento e execução do ativo imobiliário, com a valorização patrimonial de longo prazo.</p>
+    </article>
+    <article style="flex: 1 1 380px; background: #1C2A44; color: #FFFFFF; border-radius: 32px; padding: 48px 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E7DBC6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #E7DBC6">OPERADORA · SÃO PIETRO SÊNIOR</p>
+      <h3 style="margin: 0; font-size: 30px; font-weight: 500; line-height: 1.15">Operação Senior Living</h3>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300">Gestão profissional, cuidado, hospitalidade, comercial e marketing para que o empreendimento ganhe vida e mantenha uma ocupação saudável.</p>
+    </article>
+    <article style="flex: 1 1 380px; background: #E7DBC6; border-radius: 32px; padding: 48px 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.1-8 9-4.6-.9-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">GOVERNANÇA</p>
+      <h3 style="margin: 0; font-size: 30px; font-weight: 500; line-height: 1.15">Transparência para o investidor</h3>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65">Conselho de Representantes, reuniões com investidores e auditoria externa. Uma operadora com gestão profissionalizada e auditada por uma Big Four (PwC).</p>
+    </article>
+  </div>
+  <div style="margin-top: 40px; display: flex; justify-content: center">
+    <a href="parcerias.html#modelo" class="sp-btn" style="background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 32px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">VER COMO FUNCIONA A PARCERIA</a>
+  </div>
+</section>
+
+<!-- ============ PRESENÇA ============ -->
+<section id="presenca" class="sp-dark" style="background: #1C2A44; color: #FFFFFF; padding: 130px 24px">
+  <div style="max-width: 1240px; margin: 0 auto">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-end; margin-bottom: 64px">
+      <div style="flex: 1 1 460px">
+        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">PRESENÇA E EXPANSÃO</p>
+        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6.6vw, 96px); line-height: 1; color: #E7DBC6">Do Sul para todo o Brasil</h2>
       </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L3.3 9.2l6.1-.6z"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Exclusividade e personalização</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Atendimento adaptado à necessidade de cada morador.</p>
+      <p style="flex: 1 1 420px; margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300">Duas residências em operação em Porto Alegre, novos empreendimentos em lançamento com incorporadoras parceiras e cidades em estudo no Sul, no Sudeste e no Uruguai.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px">
+      <div style="flex: 1 1 300px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">2</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">EM OPERAÇÃO</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; font-weight: 300">
+          <li><a href="residencias.html#moinhos">Moinhos de Vento · Porto Alegre, RS</a></li>
+          <li><a href="residencias.html#tres-figueiras">Três Figueiras · Porto Alegre, RS</a></li>
+        </ul>
       </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.6-3.4 2.8-5.5 5.5-5.5s4.9 2.1 5.5 5.5M14 15.2c.9-.5 1.9-.7 3-.7 2.4 0 4.2 1.8 4.6 5.5"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Atendimento integral</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Médicos, nutricionista, educador físico e terapeutas.</p>
+      <div style="flex: 1 1 300px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">4</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">EM LANÇAMENTO</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; font-weight: 300">
+          <li>Passo Fundo, RS</li>
+          <li>Atrium Canela, RS</li>
+          <li>Atrium Litoral Norte, RS</li>
+          <li>São José dos Pinhais, PR</li>
+        </ul>
       </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.1-8 9-4.6-.9-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Segurança e monitoramento</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Botões de pânico, sensores e monitoramento constante.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Construído para sêniores</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Projetos pensados desde o início para essa fase da vida.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Família sempre por perto</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Visitas liberadas e espaços para receber quem você ama.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/><path d="M3 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/><path d="M8 11V5a2 2 0 0 1 4 0M16 11V5"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Lazer completo</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Spa, academia, piscina e espaços de convivência.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 36px 28px 40px 0; border-bottom: 1px solid #E2DACB; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1C2A44" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18"/><path d="M17 21V3c-2 1-3 4-3 7s1 4 3 4"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 18px; font-weight: 500">Gastronomia e nutrição</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Equilíbrio, sabor e variedade em todas as refeições do dia.</p>
+      <div style="flex: 1.4 1 380px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">11</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">CIDADES EM ESTUDO</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Bento Gonçalves</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Curitiba</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Jaraguá do Sul</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Florianópolis</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Palhoça</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Criciúma</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">São Paulo</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Campinas</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Barueri</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Uberlândia</li>
+          <li style="border: 1px solid rgba(231,219,198,0.45); border-radius: 999px; padding: 8px 14px; font-size: 14px">Montevidéu</li>
+        </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ PRODUTOS ============ -->
+<section id="produtos" style="padding: 130px 24px 120px">
+  <div style="max-width: 980px; margin: 0 auto 64px; text-align: center">
+    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">PRODUTOS</p>
+    <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6.6vw, 96px); line-height: 1">O que entregamos em cada empreendimento</h2>
+  </div>
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px">
+    <a href="residencias.html" style="flex: 1 1 340px; text-decoration: none; color: #1C2A44; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
+      <img src="assets/fachada-b8e222.jpg" alt="Fachada da residência Moinhos de Vento" style="width: 100%; height: 300px; object-fit: cover; display: block">
+      <span style="padding: 36px 38px 40px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+        <span style="font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">01</span>
+        <span style="font-size: 28px; font-weight: 500; line-height: 1.15">Residências</span>
+        <span style="font-size: 16px; line-height: 1.65">Arquitetura pensada para a longevidade, hotelaria 5 estrelas e endereços valorizados. Conheça as unidades em operação e as próximas.</span>
+        <span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 500">Ver residências →</span>
+      </span>
+    </a>
+    <a href="operacao.html" style="flex: 1 1 340px; text-decoration: none; color: #1C2A44; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
+      <img src="assets/enfermagem-444f85.jpg" alt="Enfermeira acompanhando morador pelo corredor" style="width: 100%; height: 300px; object-fit: cover; display: block">
+      <span style="padding: 36px 38px 40px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+        <span style="font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">02</span>
+        <span style="font-size: 28px; font-weight: 500; line-height: 1.15">Operação</span>
+        <span style="font-size: 16px; line-height: 1.65">Gestão integrada ao Grupo São Pietro, níveis de cuidado, equipe clínica residente e um comercial que mantém a ocupação em alta.</span>
+        <span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 500">Ver operação →</span>
+      </span>
+    </a>
+    <a href="experiencias.html" style="flex: 1 1 340px; text-decoration: none; color: #1C2A44; background: #F5F0E7; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
+      <img src="assets/atelier-pintura-1de1e0.jpg" alt="Moradoras pintando aquarelas no Ateliê de Artes" style="width: 100%; height: 300px; object-fit: cover; display: block">
+      <span style="padding: 36px 38px 40px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+        <span style="font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">03</span>
+        <span style="font-size: 28px; font-weight: 500; line-height: 1.15">Experiências</span>
+        <span style="font-size: 16px; line-height: 1.65">Uma rotina cheia de vida, com atividades, gastronomia e convivência que fazem os moradores ficarem e indicarem.</span>
+        <span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 500">Ver experiências →</span>
+      </span>
+    </a>
   </div>
 </section>
 
 <!-- ============ DEPOIMENTOS ============ -->
 <section style="background: #F5F0E7; padding: 120px 24px">
   <div style="max-width: 900px; margin: 0 auto 64px; text-align: center">
-    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">DEPOIMENTOS</p>
+    <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">QUEM VIVE A OPERAÇÃO</p>
     <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6.4vw, 92px); line-height: 1">Histórias que falam por nós</h2>
-    <p style="margin: 24px auto 0; max-width: 700px; font-size: 18px; line-height: 1.65">A confiança de uma família é o reflexo mais fiel do nosso compromisso diário com a dignidade e o bem-estar.</p>
+    <p style="margin: 24px auto 0; max-width: 700px; font-size: 18px; line-height: 1.65">A satisfação dos moradores é o que sustenta a ocupação e a reputação de cada empreendimento.</p>
   </div>
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px">
     <figure style="flex: 1 1 320px; margin: 0; background: #FFFFFF; border-radius: 28px; padding: 44px 40px; display: flex; flex-direction: column; gap: 20px">
@@ -512,74 +382,20 @@ input::placeholder,textarea::placeholder{color:#6A7284}
   </div>
 </section>
 
-<!-- ============ DÚVIDAS ============ -->
-<section id="duvidas" style="padding: 130px 24px">
-  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
-    <div style="flex: 1 1 380px">
-      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">DÚVIDAS</p>
-      <h2 style="margin: 0 0 24px; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6vw, 88px); line-height: 1">Perguntas frequentes</h2>
-      <p style="margin: 0 0 36px; font-size: 18px; line-height: 1.65">Ficou alguma pergunta? Nossos consultores ajudam você e sua família a escolher a residência e o nível de cuidado ideais.</p>
-      <a href="duvidas.html" class="sp-btn" style="display: inline-block; margin: -8px 0 36px; background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">VER TODAS AS DÚVIDAS</a>
-      <div style="height: 360px; border-radius: 28px; overflow: hidden">
-        <img src="assets/suite-6374d9.jpg" alt="Suíte com sala integrada e varanda" style="width: 100%; height: 100%; object-fit: cover">
-      </div>
+<!-- ============ CTA PARCERIA ============ -->
+<section id="contato" class="sp-dark" style="position: relative; overflow: hidden; color: #FFFFFF; padding: 130px 24px">
+  <img src="assets/casal-casarao-1c8bb3.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%">
+  <div style="position: absolute; inset: 0; background: rgba(14,22,38,0.72)"></div>
+  <div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
+    <div style="flex: 1.3 1 460px">
+      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">PARA INCORPORADORAS</p>
+      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(62px, 6.8vw, 100px); line-height: 1; color: #E7DBC6">Vamos construir juntos?</h2>
+      <p style="margin: 26px 0 0; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 540px">Se a sua incorporadora acredita na longevidade como modelo de negócio, queremos conhecer o seu projeto.</p>
     </div>
-    <div class="sp-faq" style="flex: 1.4 1 480px; border-top: 1px solid #E2DACB">
-      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="7">
-        <div style="border-bottom: 1px solid #E2DACB">
-          <button type="button" onClick="{{ f.toggle }}" aria-expanded="{{ f.expanded }}" style="width: 100%; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 12px 22px 4px; background: transparent; border: 0; cursor: pointer; text-align: left; font-family: 'Gotham', Arial, sans-serif; font-size: 18px; font-weight: 500; color: #1C2A44; border-radius: 12px">
-            <span>{{ f.q }}</span>
-            <span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; border: 1px solid #D9CFBD; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 300">{{ f.icon }}</span>
-          </button>
-          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
-            <p style="margin: 0; padding: 0 64px 28px 4px; font-size: 16px; line-height: 1.7; color: #4B5468">{{ f.a }}</p>
-          </sc-if>
-        </div>
-      </sc-for>
+    <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
+      <a href="parcerias.html#contato" class="sp-btn" style="display: inline-flex; justify-content: center; align-items: center; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">FALAR COM A EQUIPE DE PARCERIAS</a>
+      <a href="agendar-visita.html" style="display: inline-flex; justify-content: center; border: 1px solid #E7DBC6; color: #FFFFFF; text-decoration: none; padding: 17px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">QUERO VISITAR UMA RESIDÊNCIA</a>
     </div>
-  </div>
-</section>
-
-<!-- ============ CONTATO ============ -->
-<section id="contato" class="sp-dark" style="background: #1C2A44; color: #FFFFFF; padding: 120px 24px">
-  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: flex-start">
-    <div style="flex: 1 1 420px">
-      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">AGENDE UMA VISITA</p>
-      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(62px, 6.8vw, 100px); line-height: 1; color: #E7DBC6">Venha nos conhecer</h2>
-      <p style="margin: 28px 0 40px; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 460px">Agende uma visita a uma de nossas residências e sinta, pessoalmente, o cuidado São Pietro Sênior.</p>
-      <div style="display: flex; flex-direction: column; gap: 18px; font-size: 17px">
-        <a href="https://wa.me/5551996046939" style="text-decoration: none; display: flex; align-items: center; gap: 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>(51) 99604-6939 · WhatsApp</a>
-        <a href="mailto:atendimento@saopietrosenior.com.br" style="text-decoration: none; display: flex; align-items: center; gap: 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>atendimento@saopietrosenior.com.br</a>
-        <a href="https://www.instagram.com/saopietrosenior/" target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center; gap: 14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg>@saopietrosenior</a>
-      </div>
-    </div>
-    <form style="flex: 1 1 460px; background: #E7DBC6; color: #1C2A44; border-radius: 32px; padding: 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
-      <div style="display: flex; flex-wrap: wrap; gap: 18px">
-        <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Nome
-          <input type="text" name="nome" placeholder="Seu nome completo" style="height: 52px; border: 1px solid #CDBFA5; border-radius: 14px; background: #FFFFFF; padding: 0 16px; font-family: inherit; font-size: 16px; color: #1C2A44">
-        </label>
-        <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Telefone
-          <input type="tel" name="telefone" placeholder="(51) 90000-0000" style="height: 52px; border: 1px solid #CDBFA5; border-radius: 14px; background: #FFFFFF; padding: 0 16px; font-family: inherit; font-size: 16px; color: #1C2A44">
-        </label>
-      </div>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Residência de interesse
-        <select name="unidade" style="height: 52px; border: 1px solid #CDBFA5; border-radius: 14px; background: #FFFFFF; padding: 0 14px; font-family: inherit; font-size: 16px; color: #1C2A44">
-          <option>Moinhos de Vento — Porto Alegre</option>
-          <option>Três Figueiras — Porto Alegre</option>
-          <option>Atrium Canela</option>
-          <option>Atrium Camboriú</option>
-          <option>Ainda não sei</option>
-        </select>
-      </label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Mensagem
-        <textarea name="mensagem" rows="4" placeholder="Conte um pouco sobre quem vai morar com a gente" style="border: 1px solid #CDBFA5; border-radius: 14px; background: #FFFFFF; padding: 14px 16px; font-family: inherit; font-size: 16px; color: #1C2A44; resize: vertical"></textarea>
-      </label>
-      <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.55; color: #4B5468; cursor: pointer">
-        <input type="checkbox" name="lgpd" style="margin: 2px 0 0; width: 20px; height: 20px; accent-color: #1C2A44; flex: none">
-        <span>Autorizo o uso dos dados informados para contato, conforme a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</span>
-      </label>
-      <button type="button" class="sp-btn" style="margin-top: 6px; height: 56px; border: 0; border-radius: 999px; background: #1C2A44; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 500; letter-spacing: 0.1em; cursor: pointer">QUERO AGENDAR UMA VISITA</button>
-    </form>
   </div>
 </section>
 
@@ -623,39 +439,44 @@ input::placeholder,textarea::placeholder{color:#6A7284}
   </div>
 </section>
 
+
 <!-- ============ RODAPÉ ============ -->
 <footer style="background: #F5F0E7; padding: 88px 24px 36px">
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px">
     <div style="flex: 1.3 1 300px">
       <img src="assets/logo-cor-c492cf.png" alt="São Pietro Sênior" style="height: 72px; width: auto; display: block">
-      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 320px">Longevidade com propósito.</p>
+      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 340px">A primeira operadora de Senior Living e Independent Living do Brasil.</p>
       <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #4B5468">Uma empresa do <a href="https://saopietro.com.br/">Grupo São Pietro</a>.</p>
     </div>
     <div style="flex: 1 1 220px; font-size: 15px; line-height: 1.6">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">RESIDÊNCIAS</h3>
       <p style="margin: 0 0 14px"><a href="residencias.html#moinhos" style="font-weight: 500">Moinhos de Vento</a><br>R. Gonçalo de Carvalho, 347<br>Porto Alegre · RS</p>
       <p style="margin: 0 0 14px"><a href="residencias.html#tres-figueiras" style="font-weight: 500">Três Figueiras</a><br>R. Carlos Huber, 173<br>Porto Alegre · RS</p>
-      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela · RS e Camboriú · SC</p>
+      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela e Litoral Norte · RS</p>
     </div>
     <div style="flex: 0.8 1 160px; font-size: 15px">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">NAVEGUE</h3>
       <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
         <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="parcerias.html">Parcerias</a></li>
         <li><a href="residencias.html">Residências</a></li>
-        <li><a href="cuidado.html">Níveis de cuidado</a></li>
+        <li><a href="operacao.html">Operação</a></li>
         <li><a href="experiencias.html">Experiências</a></li>
         <li><a href="duvidas.html">Dúvidas</a></li>
+        <li><a href="agendar-visita.html">Agendar visita</a></li>
         <li><a href="https://www.instagram.com/saopietrosenior/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
     <div style="flex: 1.2 1 260px; font-size: 15px; line-height: 1.6">
-      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
-      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Seu talento merece o lugar certo.</p>
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">PARA INCORPORADORAS</h3>
+      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Tem um projeto para o público sênior?</p>
+      <p style="margin: 0 0 28px"><a href="parcerias.html#contato" style="font-weight: 500">Fale com a nossa equipe de parcerias →</a></p>
+      <h3 style="margin: 0 0 12px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
       <p style="margin: 0">Envie seu currículo para<br><a href="mailto:vagas@saopietro.com.br" style="font-weight: 500">vagas@saopietro.com.br</a></p>
     </div>
   </div>
   <div style="max-width: 1240px; margin: 64px auto 0; padding-top: 28px; border-top: 1px solid #E2DACB; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5468">
-    <span>São Pietro Sênior · Operadora de Senior Living · © 2026 · Todos os direitos reservados</span>
+    <span>São Pietro Sênior · Operadora de Senior Living e Independent Living · © 2026 · Todos os direitos reservados</span>
     <a href="politica-de-privacidade.html">Política de privacidade</a>
   </div>
 </footer>
@@ -664,12 +485,11 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 </template>
 <div id="dc-root"></div>
 <script src="dc-lite.js"></script>
-<script src="instagram.js" defer></script>
 <script>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { scrolled: false, menu: false, open: 0 };
+    this.state = { scrolled: false, menu: false, sub: false };
   }
   componentDidMount() {
     this._onScroll = (e) => {
@@ -681,46 +501,24 @@ class Component extends DCLogic {
     window.addEventListener('scroll', this._onScroll, { passive: true });
     document.addEventListener('scroll', this._onScroll, { passive: true, capture: true });
     this._onScroll();
+    this._onDoc = (e) => { if (!this.state.sub) return; const t = e.target; if (t && t.closest && t.closest('.sp-dd')) return; this.setState({ sub: false }); };
+    document.addEventListener('click', this._onDoc);
   }
   componentWillUnmount() {
     window.removeEventListener('scroll', this._onScroll);
     document.removeEventListener('scroll', this._onScroll, { capture: true });
+    document.removeEventListener('click', this._onDoc);
   }
+
   renderVals() {
-    const data = [
-      { q: 'O que está incluso na mensalidade?', a: 'Moradia, refeições, limpeza, segurança, cuidado assistencial 24h, acompanhamento multidisciplinar, atividades de bem-estar e integração e hotelaria premium. Itens pessoais e serviços opcionais, como lavanderia, salão, spa, medicamentos e dietas especiais, são cobrados à parte, em uma única fatura mensal.' },
-      { q: 'E se a necessidade de cuidado mudar com o tempo?', a: 'O plano de cuidado é reavaliado periodicamente e ajustado conforme a necessidade de cada morador, para que ele receba o apoio certo em cada fase.' },
-      { q: 'Posso contratar um cuidador particular?', a: 'Sim. A residência conta com enfermagem 24h e a família pode contratar um cuidador particular, que passa a seguir os protocolos da equipe.' },
-      { q: 'Como funcionam as visitas?', a: 'A família é sempre bem-vinda. Os visitantes se identificam na recepção e as visitas após as 20h pedem aviso prévio.' },
-      { q: 'O morador pode sair da residência?', a: 'Moradores independentes podem entrar e sair quando quiserem, levando um dispositivo com GPS e comunicação por voz.' },
-      { q: 'Vocês oferecem estadias curtas?', a: 'Sim. Oferecemos Day Use, estadia temporária e recuperação pós-operatória, com a mesma estrutura clínica e de hotelaria.' },
-      { q: 'Posso trazer meu animal de estimação?', a: 'Os pets são bem-vindos em visitas, no pátio interno da residência.' }
-    ];
-    const gallery = [
-      { label: 'Piscina Térmica', src: 'assets/piscina-15c0ba.jpg', alt: 'Hidroginástica na piscina térmica coberta' },
-      { label: 'Restaurante', src: 'assets/restaurante-69a91c.jpg', alt: 'Restaurante com mesas redondas e janelas para o jardim' },
-      { label: 'Ateliê de Artes', src: 'assets/atelier-desenho-110aef.jpg', alt: 'Aula de desenho no Ateliê de Artes' },
-      { label: 'Academia', src: 'assets/academia-0b3bef.jpg', alt: 'Academia com esteira, elíptico e bicicleta' },
-      { label: 'Sala de Cinema', src: 'assets/cinema-c663de.jpg', alt: 'Moradores assistindo a um filme na sala de cinema' },
-      { label: 'Jardim e Cancha de Bocha', src: 'assets/jardim-79c891.jpg', alt: 'Jardim com cancha de bocha, ombrelone e espreguiçadeiras' },
-      { label: 'Espaço de Convivência', src: 'assets/lounge-d48652.jpg', alt: 'Espaço de convivência com poltronas e vista para as árvores' },
-      { label: 'Suítes', src: 'assets/suite-tf-17a083.jpg', alt: 'Suíte com sofá, cama e piso de madeira' }
-    ];
-    const open = this.state.open;
-    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), 
-      gallery,
-      faqs: data.map((d, i) => ({
-        q: d.q,
-        a: d.a,
-        open: open === i,
-        expanded: open === i ? 'true' : 'false',
-        icon: open === i ? '−' : '+',
-        toggle: () => this.setState({ open: open === i ? -1 : i })
-      }))
+
+    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), subClass: this.state.sub ? 'is-open' : '', subExpanded: this.state.sub ? 'true' : 'false', toggleSub: () => this.setState({ sub: !this.state.sub }),
+
     };
   }
 }
 DCStart(Component);
 </script>
+<script src="instagram.js" defer></script>
 </body>
 </html>

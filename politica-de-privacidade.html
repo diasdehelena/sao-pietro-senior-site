@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade — São Pietro Sênior</title>
-<meta name="description" content="São Pietro Sênior: senior living de alto padrão do Grupo São Pietro, com residências em Porto Alegre e novas unidades a caminho.">
+<meta name="description" content="São Pietro Sênior, do Grupo São Pietro: a primeira operadora de Senior Living e Independent Living do Brasil. Operação, gestão e cuidado para empreendimentos de incorporadoras parceiras.">
 <link rel="icon" href="assets/logo-cor-c492cf.png">
 <style>
 @font-face{font-family:'Abuget';src:url('fonts/Abuget.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
@@ -62,6 +62,24 @@ header > div[style*="border-top"]{gap:8px 20px !important;font-size:12px !import
 .sp-nav.is-open{background:rgba(28,42,68,0.78) !important}
 }
 input::placeholder,textarea::placeholder{color:#6A7284}
+h1,h2,h3{text-wrap:balance}
+p,li,blockquote,figcaption{text-wrap:pretty}
+.sp-dd{position:relative}
+.sp-dd-panel{display:none}
+.sp-dd:hover .sp-dd-panel,.sp-dd:focus-within .sp-dd-panel,.sp-dd.is-open .sp-dd-panel{display:block}
+.sp-dd-btn svg{transition:transform .2s ease}
+.sp-dd:hover .sp-dd-btn svg,.sp-dd.is-open .sp-dd-btn svg{transform:rotate(180deg)}
+.sp-nav .sp-dd-item{color:#FFFFFF}
+.sp-nav .sp-dd-item:hover{background:rgba(255,255,255,0.09);color:#FFFFFF}
+.sp-nav .sp-dd-btn:hover{color:#E7DBC6}
+.sp-chip-logo img{mix-blend-mode:multiply}
+@media (max-width: 860px){
+.sp-bars{gap:4px !important}
+.sp-bars .sp-bar-val{font-size:11px !important}
+.sp-bars > .sp-hide-m{display:block !important;visibility:hidden}
+.sp-hide-m{display:none !important}
+.sp-bars > span{font-size:11px !important}
+}
 </style>
 </head>
 <body>
@@ -72,17 +90,33 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 <!-- ============ HERO ============ -->
 <div class="sp-navwrap" style="position: sticky; top: 0; height: 0; z-index: 1000">
   <nav class="sp-nav {{ menuClass }} {{ scrollClass }}" aria-label="Principal" style="position: relative; z-index: 2; margin: 32px auto 0; width: min(1180px, calc(100% - 40px)); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px 12px 30px; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; background: rgba(255,255,255,0.10); backdrop-filter: blur(12px)">
-    <a href="index.html" style="display: flex; align-items: center">
-      <img src="assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior — página inicial" style="height: 46px; width: auto; display: block">
+    <a href="index.html" style="display: flex; align-items: center" aria-label="São Pietro Sênior — página inicial">
+      <img src="assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior" style="height: 46px; width: auto; display: block">
     </a>
-    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-size: 15px; font-weight: 400">
+    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 30px; font-size: 15px; font-weight: 400">
       <a href="quem-somos.html">Quem somos</a>
-      <a href="residencias.html">Residências</a>
-      <a href="cuidado.html">Cuidado</a>
-      <a href="experiencias.html">Experiências</a>
-      <a href="duvidas.html">Dúvidas</a>
+      <a href="parcerias.html">Parcerias</a>
+      <div class="sp-dd {{ subClass }}">
+        <button type="button" class="sp-dd-btn" onClick="{{ toggleSub }}" aria-expanded="{{ subExpanded }}" aria-haspopup="true" style="background: transparent; border: 0; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 400; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; padding: 0; min-height: 44px">Produtos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="sp-dd-panel" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 16px; z-index: 5; white-space: normal">
+          <div style="width: 330px; box-sizing: border-box; background: rgba(28,42,68,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 26px; padding: 10px; box-shadow: 0 18px 40px rgba(14,22,38,0.28); display: flex; flex-direction: column; gap: 2px">
+            <a href="residencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Residências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Moinhos de Vento, Três Figueiras e as próximas unidades</span>
+            </a>
+            <a href="operacao.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Operação</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Gestão, cuidado e a estrutura que sustenta cada residência</span>
+            </a>
+            <a href="experiencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Experiências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">A rotina, a convivência e o bem-estar dos moradores</span>
+            </a>
+          </div>
+        </div>
+      </div>
     </div>
-    <a href="agendar-visita.html" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">AGENDAR VISITA</a>
+    <a href="parcerias.html#contato" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">SEJA PARCEIRO</a>
     <button type="button" class="sp-burger" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
       <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -94,11 +128,13 @@ input::placeholder,textarea::placeholder{color:#6A7284}
     <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
       <div class="sp-mobile" style="flex-basis: 100%; flex-direction: column; padding: 14px 12px 12px 0">
         <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="quem-somos.html">Quem somos</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="residencias.html">Residências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="cuidado.html">Cuidado</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="experiencias.html">Experiências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="duvidas.html">Dúvidas</a>
-        <a href="agendar-visita.html" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">AGENDAR VISITA</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="parcerias.html">Parcerias</a>
+        <p style="margin: 0; padding: 15px 4px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">PRODUTOS</p>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="residencias.html">Residências</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="operacao.html">Operação</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="experiencias.html">Experiências</a>
+        <a href="parcerias.html#contato" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">SEJA PARCEIRO</a>
+        <a href="agendar-visita.html" style="margin-top: 8px; display: flex; justify-content: center; align-items: center; min-height: 48px; font-size: 14px">Quero visitar uma residência</a>
       </div>
     </sc-if>
   </nav>
@@ -179,34 +215,38 @@ input::placeholder,textarea::placeholder{color:#6A7284}
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px">
     <div style="flex: 1.3 1 300px">
       <img src="assets/logo-cor-c492cf.png" alt="São Pietro Sênior" style="height: 72px; width: auto; display: block">
-      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 320px">Longevidade com propósito.</p>
+      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 340px">A primeira operadora de Senior Living e Independent Living do Brasil.</p>
       <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #4B5468">Uma empresa do <a href="https://saopietro.com.br/">Grupo São Pietro</a>.</p>
     </div>
     <div style="flex: 1 1 220px; font-size: 15px; line-height: 1.6">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">RESIDÊNCIAS</h3>
       <p style="margin: 0 0 14px"><a href="residencias.html#moinhos" style="font-weight: 500">Moinhos de Vento</a><br>R. Gonçalo de Carvalho, 347<br>Porto Alegre · RS</p>
       <p style="margin: 0 0 14px"><a href="residencias.html#tres-figueiras" style="font-weight: 500">Três Figueiras</a><br>R. Carlos Huber, 173<br>Porto Alegre · RS</p>
-      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela · RS e Camboriú · SC</p>
+      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela e Litoral Norte · RS</p>
     </div>
     <div style="flex: 0.8 1 160px; font-size: 15px">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">NAVEGUE</h3>
       <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
         <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="parcerias.html">Parcerias</a></li>
         <li><a href="residencias.html">Residências</a></li>
-        <li><a href="cuidado.html">Níveis de cuidado</a></li>
+        <li><a href="operacao.html">Operação</a></li>
         <li><a href="experiencias.html">Experiências</a></li>
         <li><a href="duvidas.html">Dúvidas</a></li>
+        <li><a href="agendar-visita.html">Agendar visita</a></li>
         <li><a href="https://www.instagram.com/saopietrosenior/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
     <div style="flex: 1.2 1 260px; font-size: 15px; line-height: 1.6">
-      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
-      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Seu talento merece o lugar certo.</p>
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">PARA INCORPORADORAS</h3>
+      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Tem um projeto para o público sênior?</p>
+      <p style="margin: 0 0 28px"><a href="parcerias.html#contato" style="font-weight: 500">Fale com a nossa equipe de parcerias →</a></p>
+      <h3 style="margin: 0 0 12px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
       <p style="margin: 0">Envie seu currículo para<br><a href="mailto:vagas@saopietro.com.br" style="font-weight: 500">vagas@saopietro.com.br</a></p>
     </div>
   </div>
   <div style="max-width: 1240px; margin: 64px auto 0; padding-top: 28px; border-top: 1px solid #E2DACB; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5468">
-    <span>São Pietro Sênior · Operadora de Senior Living · © 2026 · Todos os direitos reservados</span>
+    <span>São Pietro Sênior · Operadora de Senior Living e Independent Living · © 2026 · Todos os direitos reservados</span>
     <a href="politica-de-privacidade.html">Política de privacidade</a>
   </div>
 </footer>
@@ -231,13 +271,16 @@ class Component extends DCLogic {
     window.addEventListener('scroll', this._onScroll, { passive: true });
     document.addEventListener('scroll', this._onScroll, { passive: true, capture: true });
     this._onScroll();
+    this._onDoc = (e) => { if (!this.state.sub) return; const t = e.target; if (t && t.closest && t.closest('.sp-dd')) return; this.setState({ sub: false }); };
+    document.addEventListener('click', this._onDoc);
   }
   componentWillUnmount() {
     window.removeEventListener('scroll', this._onScroll);
     document.removeEventListener('scroll', this._onScroll, { capture: true });
+    document.removeEventListener('click', this._onDoc);
   }
   renderVals() {
-    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), };
+    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), subClass: this.state.sub ? 'is-open' : '', subExpanded: this.state.sub ? 'true' : 'false', toggleSub: () => this.setState({ sub: !this.state.sub }), };
   }
 }
 DCStart(Component);

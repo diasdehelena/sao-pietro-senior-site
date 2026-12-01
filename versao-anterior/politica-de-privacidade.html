@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — São Pietro Sênior</title>
+<meta name="description" content="São Pietro Sênior: senior living de alto padrão do Grupo São Pietro, com residências em Porto Alegre e novas unidades a caminho.">
+<link rel="icon" href="../assets/logo-cor-c492cf.png">
+<style>
+@font-face{font-family:'Abuget';src:url('../fonts/Abuget.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Gotham';src:url('../fonts/Gotham-Light.otf') format('opentype');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Gotham';src:url('../fonts/Gotham-Book.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Gotham';src:url('../fonts/Gotham-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Gotham';src:url('../fonts/Gotham-Bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
+body{margin:0;background:#FFFFFF}
+a{color:#1C2A44}a:hover{color:#0E1626}
+.sp-nav a{color:#FFFFFF;text-decoration:none}
+.sp-nav a:hover{color:#E7DBC6}
+.sp-btn:hover{filter:brightness(0.95)}
+.sp-dark a{color:#E7DBC6}.sp-dark a:hover{color:#FFFFFF}
+.sp-faq button:hover{background:#F5F0E7}
+.sp-track{animation:sp-scroll 70s linear infinite}
+.sp-marquee:hover .sp-track{animation-play-state:paused}
+@keyframes sp-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.sp-track{animation:none}.sp-marquee{overflow-x:auto}}
+.sp-ig-ov{opacity:0;transition:opacity .25s}
+.sp-ig:hover .sp-ig-ov,.sp-ig:focus-visible .sp-ig-ov{opacity:1}
+.sp-nav{position:absolute !important;top:20px;left:0;right:0;z-index:1000 !important;margin:0 auto !important;transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.sp-nav.is-scrolled{background:rgba(28,42,68,0.72) !important;border-color:rgba(255,255,255,0.18) !important;box-shadow:0 10px 30px rgba(14,22,38,0.18)}
+.sp-nav-spacer{height:102px}
+html{scroll-padding-top:110px}
+@media (max-width: 860px){.sp-nav{top:12px}.sp-nav-spacer{height:76px}}
+@media (max-width: 860px){
+section div,section form,section aside,section article,section label,section figure,section nav,header div{min-width:0}
+form input,form select,form textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+[style*="padding: 44px;"],[style*="padding: 48px;"],[style*="padding: 40px;"],[style*="padding: 52px 48px"],[style*="padding: 56px 52px"],[style*="padding: 60px 56px"],[style*="padding: 44px 48px"],[style*="padding: 48px 44px"],[style*="padding: 44px 40px"],[style*="padding: 40px 44px 44px"],[style*="padding: 40px 40px 44px"],[style*="padding: 32px 40px"]{padding:30px 22px !important}
+[style*="padding: 44px 48px 48px"],[style*="padding: 38px 38px 44px"]{padding:28px 22px 32px !important}
+[style*="padding: 36px 28px 40px 0"]{padding:28px 0 30px !important}
+[style*="border-radius: 36px; padding: 40px"]{padding:14px !important}
+section{padding-left:16px !important;padding-right:16px !important}
+p[style*="letter-spacing: 0.2"],p[style*="letter-spacing: 0.3"]{line-height:1.7 !important}
+header > div[style*="border-top"] span[aria-hidden="true"]{display:none}
+header > div[style*="border-top"]{gap:8px 20px !important;font-size:12px !important}
+}
+.sp-burger{display:none}
+.sp-mobile{display:none}
+.sp-mobile a{color:#FFFFFF;text-decoration:none}
+.sp-mobile a:hover{color:#E7DBC6}
+@media (min-width: 861px) and (max-width: 1180px){
+.sp-nav{gap:14px !important;padding:10px 10px 10px 22px !important;flex-wrap:nowrap !important}
+.sp-nav .sp-links{gap:6px 16px !important;font-size:14px !important;flex-wrap:nowrap !important;white-space:nowrap}
+.sp-nav .sp-links button{font-size:14px !important}
+.sp-nav .sp-logo{height:36px !important}
+.sp-nav .sp-cta{padding:10px 16px !important;font-size:12px !important;white-space:nowrap}
+}
+@media (max-width: 860px){
+.sp-nav .sp-links,.sp-nav .sp-cta{display:none !important}
+.sp-nav .sp-burger{display:inline-flex}
+.sp-nav .sp-mobile{display:flex}
+.sp-nav{width:calc(100% - 24px) !important;padding:8px 8px 8px 20px !important;border-radius:28px !important;gap:0 !important;flex-wrap:wrap !important}
+.sp-nav .sp-logo{height:36px !important}
+.sp-nav.is-open{background:rgba(28,42,68,0.78) !important}
+}
+input::placeholder,textarea::placeholder{color:#6A7284}
+</style>
+</head>
+<body>
+<template id="dc-tpl">
+
+<div style="font-family: 'Gotham', 'Montserrat', Arial, sans-serif; font-weight: 400; color: #1C2A44; background: #FFFFFF; width: 100%; overflow-x: clip">
+
+<!-- ============ HERO ============ -->
+<div class="sp-navwrap" style="position: sticky; top: 0; height: 0; z-index: 1000">
+  <nav class="sp-nav {{ menuClass }} {{ scrollClass }}" aria-label="Principal" style="position: relative; z-index: 2; margin: 32px auto 0; width: min(1180px, calc(100% - 40px)); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px 12px 30px; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; background: rgba(255,255,255,0.10); backdrop-filter: blur(12px)">
+    <a href="index.html" style="display: flex; align-items: center">
+      <img src="../assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior — página inicial" style="height: 46px; width: auto; display: block">
+    </a>
+    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-size: 15px; font-weight: 400">
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="residencias.html">Residências</a>
+      <a href="cuidado.html">Cuidado</a>
+      <a href="experiencias.html">Experiências</a>
+      <a href="duvidas.html">Dúvidas</a>
+    </div>
+    <a href="agendar-visita.html" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">AGENDAR VISITA</a>
+    <button type="button" class="sp-burger" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+      <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{ menuClosed }}" hint-placeholder-val="{{ true }}">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div class="sp-mobile" style="flex-basis: 100%; flex-direction: column; padding: 14px 12px 12px 0">
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="quem-somos.html">Quem somos</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="residencias.html">Residências</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="cuidado.html">Cuidado</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="experiencias.html">Experiências</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="duvidas.html">Dúvidas</a>
+        <a href="agendar-visita.html" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">AGENDAR VISITA</a>
+      </div>
+    </sc-if>
+  </nav>
+</div>
+<header id="inicio" style="position: relative; background: #1C2A44; color: #FFFFFF; display: flex; flex-direction: column; overflow: hidden">
+
+  <div class="sp-nav-spacer" aria-hidden="true"></div>
+
+  <div style="position: relative; z-index: 2; text-align: center; padding: 90px 24px 100px">
+    <p style="margin: 0 0 22px; font-size: 13px; letter-spacing: 0.26em; font-weight: 500; color: #E7DBC6">LEI 13.709/2018 · LGPD</p>
+    <h1 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(72px, 9vw, 124px); line-height: 1; color: #E7DBC6">Política de Privacidade</h1>
+    <p style="margin: 26px auto 0; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 640px">Como o São Pietro Sênior cuida dos dados pessoais de quem acessa este site e fala com a gente.</p>
+  </div>
+</header>
+
+<!-- ============ POLÍTICA ============ -->
+<section style="padding: 100px 24px 130px">
+  <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
+    <nav aria-label="Nesta página" style="flex: 1 1 260px; max-width: 340px; background: #F5F0E7; border-radius: 26px; padding: 30px 30px 24px; box-sizing: border-box">
+      <p style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">NESTA PÁGINA</p>
+      <ul style="margin: 0; padding: 0; list-style: none"><li><a href="#informacoes-gerais" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">1. Informações gerais</a></li><li><a href="#controlador" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">2. Quem é o responsável pelos seus dados</a></li><li><a href="#dados-coletados" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">3. Quais dados coletamos</a></li><li><a href="#finalidades" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">4. Para que usamos seus dados</a></li><li><a href="#bases-legais" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">5. Bases legais</a></li><li><a href="#compartilhamento" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">6. Com quem compartilhamos</a></li><li><a href="#retencao" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">7. Por quanto tempo guardamos</a></li><li><a href="#seguranca" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">8. Segurança</a></li><li><a href="#cookies" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">9. Cookies</a></li><li><a href="#direitos" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">10. Seus direitos</a></li><li><a href="#encarregado" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">11. Encarregado de proteção de dados</a></li><li><a href="#alteracoes" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">12. Alterações desta política</a></li><li><a href="#foro" style="display: block; padding: 9px 0; font-size: 14px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #E2DACB">13. Legislação e foro</a></li></ul>
+      <p style="margin: 20px 0 0; font-size: 13px; line-height: 1.6; color: #4B5468">Dúvidas sobre seus dados?<br><a href="mailto:dpo@saopietro.com.br" style="font-weight: 500">dpo@saopietro.com.br</a></p>
+    </nav>
+    <article style="flex: 999 1 560px; min-width: 0; max-width: 780px">
+<h2 id="informacoes-gerais" style="margin: 0 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">1. Informações gerais</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Esta Política de Privacidade explica como o <strong style="font-weight: 500">São Pietro Sênior</strong>, operadora de senior living que faz parte do Grupo São Pietro, coleta, usa, guarda e protege os dados pessoais de quem acessa o site saopietrosenior.com.br, preenche nossos formulários ou fala conosco pelos canais indicados aqui.</p>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Ela foi elaborada de acordo com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018, LGPD) e com o Marco Civil da Internet (Lei nº 12.965/2014). Sabemos que, ao procurar uma residência sênior, as famílias compartilham informações muito pessoais. Por isso, tratamos cada dado com o mesmo cuidado que dedicamos aos nossos moradores.</p>
+<h2 id="controlador" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">2. Quem é o responsável pelos seus dados</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">O controlador dos dados pessoais tratados neste site, ou seja, quem decide como e para que eles são usados, é:</p>
+<div style="margin: 0 0 22px; background: #F5F0E7; border-radius: 18px; padding: 22px 26px; font-size: 15px; line-height: 1.7; color: #1C2A44"><strong style="font-weight: 500">[Razão social do São Pietro Sênior]</strong><br>CNPJ [nº]<br>Rua Engenheiro Walter Boehl, 285, Vila Ipiranga, Porto Alegre, RS, CEP 91360-090 [confirmar endereço]</div>
+<h2 id="dados-coletados" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">3. Quais dados coletamos</h2>
+<h3 style="margin: 30px 0 12px; font-size: 19px; font-weight: 500; line-height: 1.35; color: #1C2A44">3.1. Dados que você nos informa</h3>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Quando você preenche um formulário, como o de agendamento de visita, ou fala conosco por WhatsApp, e-mail ou telefone, podemos coletar:</p>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">nome, telefone ou WhatsApp e e-mail;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">residência de interesse, tipo de interesse e melhor período para a visita;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">o grau de parentesco ou relação com o futuro morador;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">o conteúdo das mensagens que você nos enviar.</li></ul>
+<h3 style="margin: 30px 0 12px; font-size: 19px; font-weight: 500; line-height: 1.35; color: #1C2A44">3.2. Informações de saúde</h3>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Para indicar a residência e o nível de cuidado mais adequados, é natural que a família queira nos contar sobre a saúde, a autonomia ou a rotina do futuro morador, por exemplo ao indicar interesse pela Ala Memory Care ou pela recuperação pós-operatória, ou no campo de mensagem.</p>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Esses são <strong style="font-weight: 500">dados pessoais sensíveis</strong> pela LGPD. Eles só serão tratados com o seu consentimento específico e destacado, dado no formulário, e serão usados apenas para orientar o atendimento e a visita. Pedimos que você compartilhe somente o necessário: a avaliação completa de saúde é feita depois, pela nossa equipe, com o próprio interessado ou seu responsável.</p>
+<h3 style="margin: 30px 0 12px; font-size: 19px; font-weight: 500; line-height: 1.35; color: #1C2A44">3.3. Informações sobre familiares</h3>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Muitas vezes quem entra em contato é um filho, uma filha ou outro familiar. Ao informar dados de outra pessoa, você declara que tem autorização dela ou que é seu representante legal, e que as informações são as mínimas necessárias para o atendimento.</p>
+<h3 style="margin: 30px 0 12px; font-size: 19px; font-weight: 500; line-height: 1.35; color: #1C2A44">3.4. Dados de navegação</h3>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Ao acessar o site, coletamos automaticamente informações técnicas, como endereço IP, tipo de navegador e dispositivo, páginas visitadas, data e horário de acesso. Parte delas é coletada por meio de cookies, descritos no item 9.</p>
+<h2 id="finalidades" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">4. Para que usamos seus dados</h2>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">responder ao seu contato e esclarecer dúvidas;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">agendar e organizar sua visita às residências;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">indicar a residência e o nível de cuidado mais adequados e apresentar propostas;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">enviar novidades, convites para eventos e informações sobre lançamentos, como as novas residências, somente se você autorizar, podendo cancelar a qualquer momento;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">melhorar o funcionamento e o conteúdo do site;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">cumprir obrigações legais e regulatórias.</li></ul>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Não vendemos nem alugamos dados pessoais.</p>
+<h2 id="bases-legais" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">5. Bases legais</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Tratamos seus dados com base nas hipóteses previstas na LGPD, principalmente:</p>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">consentimento</strong>, em especial para dados de saúde e comunicações de marketing;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">procedimentos preliminares a um contrato</strong>, quando você solicita uma visita ou uma proposta;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">legítimo interesse</strong>, para melhorar nossos serviços e a segurança do site, sempre respeitando seus direitos;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">cumprimento de obrigação legal ou regulatória</strong> e <strong style="font-weight: 500">exercício regular de direitos</strong>.</li></ul>
+<h2 id="compartilhamento" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">6. Com quem compartilhamos</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Seus dados podem ser compartilhados apenas na medida necessária para as finalidades acima, com:</p>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">empresas do Grupo São Pietro envolvidas no seu atendimento;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">fornecedores que nos ajudam a operar o site e o atendimento, como hospedagem, ferramentas de análise de acesso (Google Analytics), atendimento por WhatsApp (Meta) e [sistema de relacionamento com clientes (CRM)];</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">autoridades públicas, quando houver obrigação legal ou ordem judicial.</li></ul>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Esses parceiros só podem usar os dados para prestar o serviço contratado e devem protegê-los. Quando houver transferência internacional, por exemplo para servidores de fornecedores fora do Brasil, ela seguirá as regras da LGPD.</p>
+<h2 id="retencao" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">7. Por quanto tempo guardamos</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Guardamos os dados pelo tempo necessário para cumprir as finalidades desta política. Dados de contato de quem não se tornou morador são mantidos por até [24 meses] após o último contato, salvo se você pedir a exclusão antes. Depois disso, são excluídos ou anonimizados, exceto quando a lei exigir sua guarda por mais tempo.</p>
+<h2 id="seguranca" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">8. Segurança</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Adotamos medidas técnicas e administrativas para proteger os dados contra acessos não autorizados, perda, alteração ou divulgação indevida, e o acesso interno é restrito às pessoas que precisam deles para o atendimento. Se ocorrer um incidente de segurança que possa causar risco ou dano relevante, comunicaremos os titulares afetados e a Autoridade Nacional de Proteção de Dados (ANPD), conforme a lei.</p>
+<h2 id="cookies" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">9. Cookies</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Cookies são pequenos arquivos salvos no seu navegador que ajudam o site a funcionar e a entender como ele é usado. Utilizamos:</p>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">essenciais</strong>: necessários para o site funcionar e não podem ser desativados;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">de desempenho</strong>: medem acessos e navegação para melhorar o site;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">de marketing</strong>: permitem mostrar conteúdos e anúncios mais relevantes;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52"><strong style="font-weight: 500">de personalização</strong>: lembram suas preferências.</li></ul>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Ao entrar no site, você pode aceitar, recusar ou personalizar os cookies não essenciais no aviso exibido na tela, e mudar sua escolha a qualquer momento. Também é possível bloqueá-los nas configurações do navegador, o que pode afetar algumas funcionalidades.</p>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">O site pode ter links e conteúdos de redes sociais, como Instagram e WhatsApp, que seguem as próprias políticas de privacidade.</p>
+<h2 id="direitos" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">10. Seus direitos</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Como titular dos dados, você pode, a qualquer momento:</p>
+<ul style="margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 10px"><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">confirmar se tratamos seus dados e acessá-los;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">corrigir dados incompletos, inexatos ou desatualizados;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários ou tratados em desacordo com a lei;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">pedir a portabilidade dos dados;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">saber com quem seus dados foram compartilhados;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">revogar o consentimento e pedir a eliminação dos dados tratados com base nele;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">se opor a um tratamento que considere irregular;</li><li style="font-size: 16px; line-height: 1.75; color: #2E3A52">apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</li></ul>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Para exercer seus direitos, envie um e-mail para <a href="mailto:dpo@saopietro.com.br">dpo@saopietro.com.br</a> com o assunto “LGPD – São Pietro Sênior”. Poderemos pedir informações para confirmar sua identidade antes de atender ao pedido.</p>
+<h2 id="encarregado" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">11. Encarregado de proteção de dados</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">O encarregado (DPO) é o canal de comunicação entre você, o São Pietro Sênior e a ANPD:</p>
+<div style="margin: 0 0 22px; background: #F5F0E7; border-radius: 18px; padding: 22px 26px; font-size: 15px; line-height: 1.7; color: #1C2A44"><strong style="font-weight: 500">[Nome do encarregado]</strong><br>E-mail: <a href="mailto:dpo@saopietro.com.br">dpo@saopietro.com.br</a><br>Rua Engenheiro Walter Boehl, 285, Vila Ipiranga, Porto Alegre, RS</div>
+<h2 id="alteracoes" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">12. Alterações desta política</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Esta política pode ser atualizada para refletir mudanças no site, nos nossos serviços ou na legislação. A versão vigente estará sempre nesta página, com a data da última atualização. Mudanças relevantes serão comunicadas no site.</p>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52"><strong style="font-weight: 500">Última atualização:</strong> [data de publicação].</p>
+<h2 id="foro" style="margin: 56px 0 18px; font-size: 26px; font-weight: 500; line-height: 1.3; color: #1C2A44">13. Legislação e foro</h2>
+<p style="margin: 0 0 18px; font-size: 16px; line-height: 1.8; color: #2E3A52">Esta política é regida pela legislação brasileira. Fica eleito o foro da comarca de Porto Alegre, RS, ressalvado o direito do consumidor de propor ações no foro do seu domicílio.</p>
+    </article>
+  </div>
+</section>
+
+<footer style="background: #F5F0E7; padding: 88px 24px 36px">
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px">
+    <div style="flex: 1.3 1 300px">
+      <img src="../assets/logo-cor-c492cf.png" alt="São Pietro Sênior" style="height: 72px; width: auto; display: block">
+      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 320px">Longevidade com propósito.</p>
+      <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #4B5468">Uma empresa do <a href="https://saopietro.com.br/">Grupo São Pietro</a>.</p>
+    </div>
+    <div style="flex: 1 1 220px; font-size: 15px; line-height: 1.6">
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">RESIDÊNCIAS</h3>
+      <p style="margin: 0 0 14px"><a href="residencias.html#moinhos" style="font-weight: 500">Moinhos de Vento</a><br>R. Gonçalo de Carvalho, 347<br>Porto Alegre · RS</p>
+      <p style="margin: 0 0 14px"><a href="residencias.html#tres-figueiras" style="font-weight: 500">Três Figueiras</a><br>R. Carlos Huber, 173<br>Porto Alegre · RS</p>
+      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela · RS e Camboriú · SC</p>
+    </div>
+    <div style="flex: 0.8 1 160px; font-size: 15px">
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">NAVEGUE</h3>
+      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="residencias.html">Residências</a></li>
+        <li><a href="cuidado.html">Níveis de cuidado</a></li>
+        <li><a href="experiencias.html">Experiências</a></li>
+        <li><a href="duvidas.html">Dúvidas</a></li>
+        <li><a href="https://www.instagram.com/saopietrosenior/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div style="flex: 1.2 1 260px; font-size: 15px; line-height: 1.6">
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
+      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Seu talento merece o lugar certo.</p>
+      <p style="margin: 0">Envie seu currículo para<br><a href="mailto:vagas@saopietro.com.br" style="font-weight: 500">vagas@saopietro.com.br</a></p>
+    </div>
+  </div>
+  <div style="max-width: 1240px; margin: 64px auto 0; padding-top: 28px; border-top: 1px solid #E2DACB; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5468">
+    <span>São Pietro Sênior · Operadora de Senior Living · © 2026 · Todos os direitos reservados</span>
+    <a href="politica-de-privacidade.html">Política de privacidade</a>
+  </div>
+</footer>
+
+</div>
+</template>
+<div id="dc-root"></div>
+<script src="../dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { scrolled: false, menu: false };
+  }
+  componentDidMount() {
+    this._onScroll = (e) => {
+      const t = e && e.target && e.target !== document ? e.target : null;
+      const y = Math.max(window.scrollY || 0, (document.scrollingElement && document.scrollingElement.scrollTop) || 0, (t && t.scrollTop) || 0);
+      const sc = y > 40;
+      if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    document.addEventListener('scroll', this._onScroll, { passive: true, capture: true });
+    this._onScroll();
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    document.removeEventListener('scroll', this._onScroll, { capture: true });
+  }
+  renderVals() {
+    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), };
+  }
+}
+DCStart(Component);
+</script>
+</body>
+</html>

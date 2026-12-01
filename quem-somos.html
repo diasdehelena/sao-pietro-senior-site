@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quem Somos — São Pietro Sênior</title>
-<meta name="description" content="São Pietro Sênior: senior living de alto padrão do Grupo São Pietro, com residências em Porto Alegre e novas unidades a caminho.">
+<title>Quem somos — São Pietro Sênior</title>
+<meta name="description" content="São Pietro Sênior, do Grupo São Pietro: a primeira operadora de Senior Living e Independent Living do Brasil. Operação, gestão e cuidado para empreendimentos de incorporadoras parceiras.">
 <link rel="icon" href="assets/logo-cor-c492cf.png">
 <style>
 @font-face{font-family:'Abuget';src:url('fonts/Abuget.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
@@ -62,6 +62,24 @@ header > div[style*="border-top"]{gap:8px 20px !important;font-size:12px !import
 .sp-nav.is-open{background:rgba(28,42,68,0.78) !important}
 }
 input::placeholder,textarea::placeholder{color:#6A7284}
+h1,h2,h3{text-wrap:balance}
+p,li,blockquote,figcaption{text-wrap:pretty}
+.sp-dd{position:relative}
+.sp-dd-panel{display:none}
+.sp-dd:hover .sp-dd-panel,.sp-dd:focus-within .sp-dd-panel,.sp-dd.is-open .sp-dd-panel{display:block}
+.sp-dd-btn svg{transition:transform .2s ease}
+.sp-dd:hover .sp-dd-btn svg,.sp-dd.is-open .sp-dd-btn svg{transform:rotate(180deg)}
+.sp-nav .sp-dd-item{color:#FFFFFF}
+.sp-nav .sp-dd-item:hover{background:rgba(255,255,255,0.09);color:#FFFFFF}
+.sp-nav .sp-dd-btn:hover{color:#E7DBC6}
+.sp-chip-logo img{mix-blend-mode:multiply}
+@media (max-width: 860px){
+.sp-bars{gap:4px !important}
+.sp-bars .sp-bar-val{font-size:11px !important}
+.sp-bars > .sp-hide-m{display:block !important;visibility:hidden}
+.sp-hide-m{display:none !important}
+.sp-bars > span{font-size:11px !important}
+}
 </style>
 </head>
 <body>
@@ -69,20 +87,35 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 
 <div style="font-family: 'Gotham', 'Montserrat', Arial, sans-serif; font-weight: 400; color: #1C2A44; background: #FFFFFF; width: 100%; overflow-x: clip">
 
-<!-- ============ HERO ============ -->
 <div class="sp-navwrap" style="position: sticky; top: 0; height: 0; z-index: 1000">
   <nav class="sp-nav {{ menuClass }} {{ scrollClass }}" aria-label="Principal" style="position: relative; z-index: 2; margin: 32px auto 0; width: min(1180px, calc(100% - 40px)); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px 12px 30px; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; background: rgba(255,255,255,0.10); backdrop-filter: blur(12px)">
-    <a href="index.html" style="display: flex; align-items: center">
-      <img src="assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior — página inicial" style="height: 46px; width: auto; display: block">
+    <a href="index.html" style="display: flex; align-items: center" aria-label="São Pietro Sênior — página inicial">
+      <img src="assets/logo-negativo-c9ce38.png" class="sp-logo" alt="São Pietro Sênior" style="height: 46px; width: auto; display: block">
     </a>
-    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-size: 15px; font-weight: 400">
-      <a href="quem-somos.html" aria-current="page" style="font-weight: 700">Quem somos</a>
-      <a href="residencias.html">Residências</a>
-      <a href="cuidado.html">Cuidado</a>
-      <a href="experiencias.html">Experiências</a>
-      <a href="duvidas.html">Dúvidas</a>
+    <div class="sp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 30px; font-size: 15px; font-weight: 400">
+      <a href="quem-somos.html" style="font-weight: 700">Quem somos</a>
+      <a href="parcerias.html">Parcerias</a>
+      <div class="sp-dd {{ subClass }}">
+        <button type="button" class="sp-dd-btn" onClick="{{ toggleSub }}" aria-expanded="{{ subExpanded }}" aria-haspopup="true" style="background: transparent; border: 0; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 400; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; padding: 0; min-height: 44px">Produtos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="sp-dd-panel" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 16px; z-index: 5; white-space: normal">
+          <div style="width: 330px; box-sizing: border-box; background: rgba(28,42,68,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 26px; padding: 10px; box-shadow: 0 18px 40px rgba(14,22,38,0.28); display: flex; flex-direction: column; gap: 2px">
+            <a href="residencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Residências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Moinhos de Vento, Três Figueiras e as próximas unidades</span>
+            </a>
+            <a href="operacao.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Operação</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">Gestão, cuidado e a estrutura que sustenta cada residência</span>
+            </a>
+            <a href="experiencias.html" class="sp-dd-item" style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none">
+              <span style="font-size: 15px; font-weight: 500">Experiências</span>
+              <span style="font-size: 13px; line-height: 1.45; font-weight: 300; color: rgba(255,255,255,0.72)">A rotina, a convivência e o bem-estar dos moradores</span>
+            </a>
+          </div>
+        </div>
+      </div>
     </div>
-    <a href="agendar-visita.html" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">AGENDAR VISITA</a>
+    <a href="parcerias.html#contato" class="sp-btn sp-cta" style="background: #E7DBC6; color: #1C2A44; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">SEJA PARCEIRO</a>
     <button type="button" class="sp-burger" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
       <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -93,141 +126,201 @@ input::placeholder,textarea::placeholder{color:#6A7284}
     </button>
     <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
       <div class="sp-mobile" style="flex-basis: 100%; flex-direction: column; padding: 14px 12px 12px 0">
-        <a href="quem-somos.html" aria-current="page" style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px; font-weight: 700">Quem somos</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="residencias.html">Residências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="cuidado.html">Cuidado</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="experiencias.html">Experiências</a>
-        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="duvidas.html">Dúvidas</a>
-        <a href="agendar-visita.html" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">AGENDAR VISITA</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px; font-weight: 700;" href="quem-somos.html">Quem somos</a>
+        <a style="padding: 15px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 17px;" href="parcerias.html">Parcerias</a>
+        <p style="margin: 0; padding: 15px 4px 4px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">PRODUTOS</p>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="residencias.html">Residências</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="operacao.html">Operação</a>
+        <a style="padding: 11px 4px 11px 18px; font-size: 16px;" href="experiencias.html">Experiências</a>
+        <a href="parcerias.html#contato" class="sp-btn" style="margin-top: 16px; display: flex; justify-content: center; align-items: center; min-height: 52px; background: #E7DBC6; color: #1C2A44; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">SEJA PARCEIRO</a>
+        <a href="agendar-visita.html" style="margin-top: 8px; display: flex; justify-content: center; align-items: center; min-height: 48px; font-size: 14px">Quero visitar uma residência</a>
       </div>
     </sc-if>
   </nav>
 </div>
-<header id="inicio" style="position: relative; min-height: 760px; display: flex; flex-direction: column; color: #FFFFFF; overflow: hidden">
+<header id="inicio" style="position: relative; min-height: 780px; display: flex; flex-direction: column; color: #FFFFFF; overflow: hidden">
   <img src="assets/hero-varanda-6c0d97.jpg" alt="Morador na varanda da suíte olhando a vista da cidade ao entardecer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 65%">
-  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,22,38,0.62) 0%, rgba(14,22,38,0.30) 45%, rgba(14,22,38,0.78) 100%)"></div>
-
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,22,38,0.66) 0%, rgba(14,22,38,0.36) 45%, rgba(14,22,38,0.82) 100%)"></div>
 
   <div class="sp-nav-spacer" aria-hidden="true"></div>
 
-  <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 70px 24px 90px">
+  <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 70px 24px 60px">
     <p style="margin: 0 0 26px; font-size: 13px; letter-spacing: 0.26em; font-weight: 500; color: #E7DBC6">QUEM SOMOS</p>
-    <h1 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(76px, 10vw, 140px); line-height: 1; max-width: 1100px">Longevidade com Propósito</h1>
-    <p style="margin: 34px 0 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.65; font-weight: 300; max-width: 760px">A São Pietro Sênior faz parte do Grupo São Pietro e é reconhecida como a primeira operadora de senior living de alto padrão do Brasil. Nascemos com um propósito claro: ressignificar a forma de envelhecer, colocando a pessoa no centro de tudo.</p>
+    <h1 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(76px, 10vw, 140px); line-height: 1; max-width: 1100px">Pioneiros em longevidade</h1>
+    <p style="margin: 34px 0 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.65; font-weight: 300; max-width: 800px">Somos a primeira operadora de Senior Living e Independent Living do Brasil. Fazemos parte do Grupo São Pietro, atuamos em todo o país e conectamos pessoas a incorporadoras que acreditam nesse modelo e percebem o valor da operação.</p>
+  </div>
+
+  <div style="position: relative; z-index: 2; border-top: 1px solid rgba(255,255,255,0.25); display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 48px; padding: 24px 24px 28px; font-size: 13px; letter-spacing: 0.14em; color: #E7DBC6">
+    <span>SENIOR LIVING</span><span aria-hidden="true">·</span>
+    <span>INDEPENDENT LIVING</span><span aria-hidden="true">·</span>
+    <span>MEMORY CARE</span><span aria-hidden="true">·</span>
+    <span>ATUAÇÃO EM TODO O BRASIL</span>
   </div>
 </header>
 
-<!-- ============ NOVO JEITO ============ -->
-<section style="padding: 130px 24px 60px">
+<!-- ============ PROPÓSITO ============ -->
+<section id="proposito" style="padding: 130px 24px 120px">
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
     <div style="flex: 1.2 1 480px; background: #F5F0E7; border-radius: 32px; padding: 60px 56px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center">
-      <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">NOSSO MODELO</p>
-      <h2 style="margin: 0 0 30px; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(54px, 5.4vw, 80px); line-height: 1.02">Um novo jeito de viver a longevidade</h2>
-      <p style="margin: 0 0 20px; font-size: 22px; line-height: 1.5; font-weight: 300">Envelhecer é um privilégio, e viver bem é uma escolha.</p>
-      <p style="margin: 0 0 20px; font-size: 17px; line-height: 1.75">Na São Pietro Sênior, acreditamos que a longevidade deve ser acompanhada de liberdade, vínculos e cuidado integral. Por isso, desenvolvemos um modelo inovador que integra moradia sofisticada, bem-estar, segurança, hospitalidade, saúde e convivência social em um ambiente pensado para quem deseja viver plenamente cada fase da vida.</p>
-      <p style="margin: 0; font-size: 17px; line-height: 1.75">Mais do que um lugar para morar, a São Pietro Sênior é um <strong style="font-weight: 500">ecossistema de vida</strong>, onde cada detalhe é planejado para estimular a autonomia, preservar a individualidade e promover experiências que façam sentido para cada morador.</p>
+      <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">NOSSO PROPÓSITO</p>
+      <h2 style="margin: 0 0 30px; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(54px, 5.4vw, 80px); line-height: 1.02">Conectar pessoas e incorporadoras</h2>
+      <p style="margin: 0 0 20px; font-size: 22px; line-height: 1.5; font-weight: 300">Longevidade não é apenas viver mais. É viver com propósito.</p>
+      <p style="margin: 0 0 20px; font-size: 17px; line-height: 1.75">Nascemos para ressignificar a forma de envelhecer no Brasil. Para isso, unimos dois lados que precisam um do outro: pessoas que querem viver essa fase com autonomia, cuidado e convivência, e incorporadoras que querem criar empreendimentos para esse público.</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.75">Nosso papel é fazer essa conexão funcionar todos os dias. Levamos para cada empreendimento a <strong style="font-weight: 500">operação</strong>: a gestão, o cuidado, a hospitalidade e a experiência que transformam um prédio em um lar e um ativo imobiliário em um negócio sustentável.</p>
     </div>
     <div style="flex: 1 1 400px; min-height: 620px; border-radius: 32px; overflow: hidden; position: relative">
-      <img src="assets/leitura-80bec7.jpg" alt="Morador lendo um livro em uma poltrona no lounge" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+      <img src="assets/familia-a94410.jpg" alt="Moradora sorrindo ao lado da família e de uma enfermeira" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
     </div>
   </div>
 
-  <div style="max-width: 1240px; margin: 24px auto 0; display: flex; flex-wrap: wrap; gap: 14px">
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Moradia sofisticada</div>
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Bem-estar</div>
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Segurança</div>
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Hospitalidade</div>
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Saúde</div>
-    <div style="flex: 1 1 180px; border: 1px solid #E2DACB; border-radius: 999px; padding: 16px 22px; text-align: center; font-size: 15px; font-weight: 500">Convivência social</div>
+  <div style="max-width: 1240px; margin: 24px auto 0; display: flex; flex-wrap: wrap; gap: 24px">
+    <div style="flex: 1 1 300px; border: 1px solid #E2DACB; border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+      <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">PARA AS PESSOAS</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65">Um lar de alto padrão, com hotelaria, segurança e o cuidado certo em cada fase, sem abrir mão da independência.</p>
+    </div>
+    <div style="flex: 1 1 300px; border: 1px solid #E2DACB; border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+      <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">PARA AS INCORPORADORAS</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65">Uma operadora experiente desde o projeto, com marca, gestão profissional e um comercial que dá vida ao empreendimento.</p>
+    </div>
+    <div style="flex: 1 1 300px; border: 1px solid #E2DACB; border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+      <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">PARA OS INVESTIDORES</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.65">Um ativo com receita recorrente, baixa rotatividade de moradores e governança transparente, com auditoria externa.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ PIONEIRISMO ============ -->
-<section style="padding: 70px 24px 130px">
+<section id="pioneirismo" style="padding: 20px 24px 130px">
   <div style="max-width: 980px; margin: 0 auto 72px; text-align: center">
     <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">PIONEIRISMO</p>
     <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6.4vw, 94px); line-height: 1">Pioneirismo que define padrões</h2>
-    <p style="margin: 28px auto 0; max-width: 820px; font-size: 18px; line-height: 1.7">Como primeira operadora de senior living de alto padrão no país, a São Pietro Sênior exerce um papel essencial no desenvolvimento do setor. Criamos referências, estabelecemos protocolos, formamos equipes especializadas e elevamos o nível de qualidade do cuidado no Brasil, sempre alinhados às melhores práticas internacionais e à realidade cultural brasileira.</p>
+    <p style="margin: 28px auto 0; max-width: 820px; font-size: 18px; line-height: 1.7">Como primeira operadora do país em Senior Living e Independent Living, ajudamos a construir o setor no Brasil. Criamos referências, estabelecemos protocolos, formamos equipes especializadas e elevamos o nível do cuidado, sempre alinhados às melhores práticas internacionais e à cultura brasileira.</p>
   </div>
 
   <div style="max-width: 1240px; margin: 0 auto; background: #2A3B5C; border-radius: 36px; padding: 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
-    <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
-      <div style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
-        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500; color: #E7DBC6">Inovação</p>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Buscamos constantemente novas formas de cuidar, com tecnologia e protocolos que acompanham as melhores referências do mundo.</p>
-      </div>
-      <div style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
-        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500; color: #E7DBC6">Humanização</p>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Cada morador é único. Respeitamos trajetórias, desejos e o ritmo de cada pessoa.</p>
-      </div>
-      <div style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
-        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500; color: #E7DBC6">Gestão profissional</p>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6">Excelência operacional que garante segurança, conforto e tranquilidade para moradores e familiares.</p>
-      </div>
-    </div>
+    <ol style="flex: 1 1 420px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+      <li style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
+        <p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">2024</p>
+        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500">O primeiro residencial sênior de alto padrão do Brasil</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Inauguramos a residência Três Figueiras, em Porto Alegre, que chegou perto de 90% de ocupação em sete meses.</p>
+      </li>
+      <li style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
+        <p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">2026</p>
+        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500">O primeiro Memory Care do Sul do país</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">A residência Moinhos de Vento inicia a operação com uma ala dedicada a sêniores com Alzheimer e outras alterações neurológicas.</p>
+      </li>
+      <li style="background: #3B4E73; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.16); border-radius: 22px; padding: 28px 30px">
+        <p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">PRÓXIMOS PASSOS</p>
+        <p style="margin: 0 0 6px; font-size: 22px; font-weight: 500">Novas operações com incorporadoras parceiras</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Passo Fundo, Canela, Litoral Norte gaúcho e São José dos Pinhais em lançamento, e cidades em estudo do Sul ao Sudeste.</p>
+      </li>
+    </ol>
     <div style="flex: 1.2 1 460px; min-height: 460px; border-radius: 26px; overflow: hidden; position: relative">
-      <img src="assets/fachada-moinhos-316bda.jpg" alt="Fachada de residência São Pietro Sênior com casarão histórico ao lado" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% center">
+      <img src="assets/fachada-moinhos-316bda.jpg" alt="Fachada da residência Moinhos de Vento com o casarão histórico ao lado" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% center">
     </div>
   </div>
 </section>
 
-<!-- ============ PROPÓSITO ============ -->
-<section style="background: #1C2A44; color: #FFFFFF; padding: 130px 24px 140px">
+<!-- ============ MERCADO ============ -->
+<section id="mercado" style="background: #F5F0E7; padding: 130px 24px">
   <div style="max-width: 1240px; margin: 0 auto">
-    <div style="display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-end; margin-bottom: 72px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-end; margin-bottom: 64px">
       <div style="flex: 1 1 460px">
-        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">NOSSO DNA</p>
-        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6.6vw, 96px); line-height: 1; color: #E7DBC6">O propósito que nos move</h2>
+        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">O MERCADO</p>
+        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6vw, 88px); line-height: 1">A longevidade é o novo mercado</h2>
       </div>
-      <p style="flex: 1 1 420px; margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300">Inserida no DNA do Grupo São Pietro, a São Pietro Sênior é guiada pela convicção de que longevidade não é apenas viver mais, mas viver com sentido.</p>
-    </div>
-
-    <div style="display: flex; flex-wrap: wrap; border-top: 1px solid rgba(231,219,198,0.25)">
-      <div style="flex: 1 1 260px; padding: 34px 28px 38px 0; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E7DBC6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 19px; font-weight: 500">Ética</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Transparência e respeito em cada relação, com moradores, famílias e equipes.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 34px 28px 38px 0; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E7DBC6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.1-8 9-4.6-.9-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 19px; font-weight: 500">Responsabilidade</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Cuidado sério com a saúde, a segurança e a confiança de quem nos escolhe.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 34px 28px 38px 0; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E7DBC6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 19px; font-weight: 500">Visão de longo prazo</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Decisões pensadas para durar, acompanhando o morador em cada fase da vida.</p>
-      </div>
-      <div style="flex: 1 1 260px; padding: 34px 28px 38px 0; box-sizing: border-box">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E7DBC6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-        <h3 style="margin: 18px 0 8px; font-size: 19px; font-weight: 500">Impacto positivo</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 300">Contribuir para uma sociedade que valoriza e respeita a longevidade.</p>
+      <div style="flex: 1 1 420px; font-size: 18px; line-height: 1.7">
+        <p style="margin: 0 0 18px">Entre 2000 e 2023, a proporção de idosos na população brasileira quase dobrou, de 8,7% para 15,6%. São cerca de 33 milhões de pessoas com 60 anos ou mais, e o IBGE projeta 37,8% da população nessa faixa em 2070.</p>
+        <p style="margin: 0">O público sênior também concentra cada vez mais renda: segundo o Instituto Locomotiva, a economia prateada movimenta R$&nbsp;1,8 trilhão por ano e deve chegar a R$&nbsp;3,8 trilhões até 2044.</p>
       </div>
     </div>
 
-    <div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
-      <div style="flex: 1 1 380px; display: flex; flex-direction: column; justify-content: center; padding: 8px 12px 8px 0">
-        <p style="margin: 0 0 20px; font-size: 24px; line-height: 1.5; font-weight: 300; color: #E7DBC6">Aqui, cada história importa.</p>
-        <p style="margin: 0; font-size: 17px; line-height: 1.75; font-weight: 300">Cada escolha respeita trajetórias, desejos e sonhos. Cada dia é uma oportunidade de construir vínculos, estimular o bem-estar físico e emocional e fortalecer o sentimento de pertencimento.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px">
+      <figure style="flex: 1 1 460px; margin: 0; background: #FFFFFF; border-radius: 32px; padding: 44px 44px 36px; box-sizing: border-box">
+        <figcaption>
+          <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">POPULAÇÃO COM 60 ANOS OU MAIS</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 500">Quase o dobro em pouco mais de duas décadas</p>
+        </figcaption>
+        <div role="img" aria-label="Gráfico de barras: pessoas com 60 anos ou mais na população brasileira. 8,7% em 2000, 15,6% em 2023 e 37,8% projetados para 2070." style="margin-top: 20px"><div aria-hidden="true"><div class="sp-bars" style="display: flex; align-items: flex-end; gap: 10px; height: 230px; border-bottom: 1px solid #CDBFA5; padding-top: 28px; box-sizing: content-box"><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">8,7%</span><div style="width: 100%; max-width: 64px; height: 23.0%; background: #3B4E73; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">15,6%</span><div style="width: 100%; max-width: 64px; height: 41.3%; background: #3B4E73; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">37,8%</span><div style="width: 100%; max-width: 64px; height: 100.0%; background: repeating-linear-gradient(135deg, #3B4E73 0 6px, transparent 6px 11px); border: 1.5px solid #1C2A44; box-sizing: border-box; border-radius: 10px 10px 3px 3px"></div></div></div><div class="sp-bars" style="display: flex; gap: 10px; margin-top: 10px"><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2000</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2023</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2070*</span></div></div></div>
+        <p style="margin: 22px 0 0; font-size: 13px; line-height: 1.6; color: #4B5468">*Projeção. Fonte: IBGE, Projeções da População.</p>
+      </figure>
+      <figure style="flex: 1 1 460px; margin: 0; background: #FFFFFF; border-radius: 32px; padding: 44px 44px 36px; box-sizing: border-box">
+        <figcaption>
+          <p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">ECONOMIA PRATEADA</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 500">Mais renda e mais desejo de autonomia</p>
+        </figcaption>
+        <div role="img" aria-label="Gráfico de barras: a economia prateada movimenta 1,8 trilhão de reais ao ano e deve chegar a 3,8 trilhões em 2044." style="margin-top: 20px"><div aria-hidden="true"><div class="sp-bars" style="display: flex; align-items: flex-end; gap: 10px; height: 230px; border-bottom: 1px solid #CDBFA5; padding-top: 28px; box-sizing: content-box"><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">R$ 1,8 tri</span><div style="width: 100%; max-width: 64px; height: 47.4%; background: #B9A57E; border-radius: 10px 10px 3px 3px"></div></div><div style="flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end"><span class="sp-bar-val" style="font-size: 14px; font-weight: 500; color: #1C2A44; margin-bottom: 8px; white-space: nowrap">R$ 3,8 tri</span><div style="width: 100%; max-width: 64px; height: 100.0%; background: repeating-linear-gradient(135deg, #B9A57E 0 6px, transparent 6px 11px); border: 1.5px solid #1C2A44; box-sizing: border-box; border-radius: 10px 10px 3px 3px"></div></div></div><div class="sp-bars" style="display: flex; gap: 10px; margin-top: 10px"><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">Hoje</span><span style="flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; color: #4B5468; white-space: nowrap; overflow: visible">2044*</span></div></div></div>
+        <p style="margin: 22px 0 0; font-size: 13px; line-height: 1.6; color: #4B5468">Valor movimentado por ano. *Projeção. Fonte: Instituto Locomotiva.</p>
+      </figure>
+    </div>
+
+    <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+      <div style="flex: 1 1 460px; background: #1C2A44; color: #FFFFFF; border-radius: 32px; padding: 48px 44px; box-sizing: border-box">
+        <h3 style="margin: 0 0 26px; font-family: 'Abuget', cursive; font-weight: 400; font-size: 58px; line-height: 1; color: #E7DBC6">Por que o Senior Living atrai investidores</h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid rgba(231,219,198,0.25)">
+          <li style="padding: 16px 0; border-bottom: 1px solid rgba(231,219,198,0.25); font-size: 17px; font-weight: 300">Alta demanda e baixa oferta</li>
+          <li style="padding: 16px 0; border-bottom: 1px solid rgba(231,219,198,0.25); font-size: 17px; font-weight: 300">Elevadas taxas de ocupação</li>
+          <li style="padding: 16px 0; border-bottom: 1px solid rgba(231,219,198,0.25); font-size: 17px; font-weight: 300">Baixa rotatividade de moradores</li>
+          <li style="padding: 16px 0; border-bottom: 1px solid rgba(231,219,198,0.25); font-size: 17px; font-weight: 300">Receita recorrente e previsível</li>
+          <li style="padding: 16px 0; border-bottom: 1px solid rgba(231,219,198,0.25); font-size: 17px; font-weight: 300">Potencial de valorização no longo prazo</li>
+        </ul>
       </div>
-      <div style="flex: 1 1 260px; height: 380px; border-radius: 26px; overflow: hidden">
-        <img src="assets/atividade-606eed.jpg" alt="Morador fazendo exercício com bola ao ar livre, acompanhado por uma profissional" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% center">
-      </div>
-      <div style="flex: 1 1 260px; height: 380px; border-radius: 26px; overflow: hidden">
-        <img src="assets/familia-a94410.jpg" alt="Moradora sorrindo ao lado da família e de uma enfermeira" style="width: 100%; height: 100%; object-fit: cover">
+      <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 24px">
+        <div style="flex: 1; background: #FFFFFF; border-radius: 32px; padding: 40px 40px; box-sizing: border-box">
+          <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">INDEPENDENT LIVING</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.65">Para o sênior autônomo que quer morar com serviços de hotelaria, segurança e convivência, em um endereço valorizado e com liberdade para manter a própria rotina.</p>
+        </div>
+        <div style="flex: 1; background: #FFFFFF; border-radius: 32px; padding: 40px 40px; box-sizing: border-box">
+          <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500; color: #7A6644">SENIOR LIVING</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.65">Moradia com hospitalidade e cuidado contínuo, da assistência pontual aos cuidados integrais e ao Memory Care, com equipe clínica residente. Operamos os dois modelos.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ FRASE ============ -->
-<section style="position: relative; min-height: 640px; display: flex; align-items: center; justify-content: center; overflow: hidden; color: #FFFFFF; text-align: center">
-  <img src="assets/casal-casarao-1c8bb3.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%">
-  <div style="position: absolute; inset: 0; background: rgba(14,22,38,0.58)"></div>
-  <div style="position: relative; max-width: 1000px; padding: 100px 24px">
-    <p style="margin: 0 0 22px; font-size: 13px; letter-spacing: 0.26em; font-weight: 500; color: #E7DBC6">SÃO PIETRO SÊNIOR · LONGEVIDADE COM PROPÓSITO</p>
-    <p style="margin: 0; font-family: 'Abuget', cursive; font-size: clamp(56px, 6.8vw, 100px); line-height: 1.05">Porque viver bem é continuar sendo quem se é</p>
-    <p style="margin: 30px 0 0; font-size: 20px; line-height: 1.6; font-weight: 300; letter-spacing: 0.04em">com cuidado, liberdade e significado.</p>
+<!-- ============ PRESENÇA ============ -->
+<section id="presenca" class="sp-dark" style="background: #1C2A44; color: #FFFFFF; padding: 130px 24px">
+  <div style="max-width: 1240px; margin: 0 auto">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-end; margin-bottom: 64px">
+      <div style="flex: 1 1 460px">
+        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">ONDE ATUAMOS</p>
+        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(58px, 6.6vw, 96px); line-height: 1; color: #E7DBC6">Atuamos em todo o Brasil</h2>
+      </div>
+      <p style="flex: 1 1 420px; margin: 0; font-size: 18px; line-height: 1.7; font-weight: 300">Nascemos em Porto Alegre e levamos o modelo para onde houver uma incorporadora parceira e demanda por longevidade com qualidade. Hoje, estamos em operação no Sul e em estudo do Sul ao Sudeste, além do Uruguai.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px">
+      <div style="flex: 1 1 300px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">2</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">EM OPERAÇÃO</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; font-weight: 300">
+          <li><a href="residencias.html#moinhos">Moinhos de Vento · Porto Alegre, RS</a></li>
+          <li><a href="residencias.html#tres-figueiras">Três Figueiras · Porto Alegre, RS</a></li>
+        </ul>
+      </div>
+      <div style="flex: 1 1 300px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">4</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">EM LANÇAMENTO</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; font-weight: 300">
+          <li>Passo Fundo, RS</li>
+          <li>Atrium Canela, RS</li>
+          <li>Atrium Litoral Norte, RS</li>
+          <li>São José dos Pinhais, PR</li>
+        </ul>
+      </div>
+      <div style="flex: 1.4 1 380px; background: #2A3B5C; border: 1px solid rgba(255,255,255,0.14); border-radius: 28px; padding: 36px 34px; box-sizing: border-box">
+        <p style="margin: 0; font-weight: 300; font-size: 60px; line-height: 1; color: #E7DBC6">11</p>
+        <p style="margin: 10px 0 20px; font-size: 13px; letter-spacing: 0.18em; font-weight: 500">CIDADES EM ESTUDO</p>
+        <div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px; font-weight: 300; line-height: 1.55">
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">RS</strong> · Bento Gonçalves</p>
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">PR</strong> · Curitiba</p>
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">SC</strong> · Jaraguá do Sul, Florianópolis, Palhoça e Criciúma</p>
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">SP</strong> · São Paulo, Campinas e Barueri</p>
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">MG</strong> · Uberlândia</p>
+          <p style="margin: 0"><strong style="font-weight: 500; color: #E7DBC6">URUGUAI</strong> · Montevidéu</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -237,36 +330,34 @@ input::placeholder,textarea::placeholder{color:#6A7284}
     <div style="display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
       <div style="flex: 1 1 440px">
         <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #7A6644">GRUPO SÃO PIETRO</p>
-        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6vw, 88px); line-height: 1">Mais de 15 anos cuidando com excelência</h2>
+        <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(56px, 6vw, 88px); line-height: 1">Um ecossistema de saúde por trás da operação</h2>
       </div>
       <div style="flex: 1 1 480px; font-size: 17px; line-height: 1.75">
-        <p style="margin: 0 0 20px">O Grupo São Pietro tem uma história de mais de 15 anos de atuação, com o firme propósito de cuidar com excelência para transformar vidas. Em nossas diversas maneiras de servir, atuamos com humanização, cuidado, atenção e respeito.</p>
-        <p style="margin: 0 0 20px">Com o passar dos anos, nossa história nos mostrou novos caminhos e ampliou a atuação do Grupo. Hoje, nos consolidamos como uma marca forte no Rio Grande do Sul, trazendo novos negócios para a região.</p>
-        <p style="margin: 0">Somos referência em oftalmologia, com consultas, exames e cirurgias, para pacientes particulares, de convênios e, em algumas unidades, também pelo SUS.</p>
+        <p style="margin: 0 0 20px">O Grupo São Pietro tem mais de 15 anos de atuação com o propósito de cuidar com excelência para transformar vidas. É um ecossistema de saúde diversificado, que se retroalimenta e está em plena expansão.</p>
+        <p style="margin: 0">A São Pietro Sênior é um dos quatro pilares corporativos do Grupo e conta com toda a sua estrutura de saúde, gestão e serviços compartilhados.</p>
       </div>
     </div>
 
-    <div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px">
-      <article style="flex: 1 1 360px; background: #F5F0E7; border-radius: 28px; padding: 40px 40px 44px">
-        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">ENSINO E CUIDADO</p>
-        <h3 style="margin: 0 0 14px; font-size: 24px; font-weight: 500; line-height: 1.25">Hospital Banco de Olhos São Pietro</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.7">O maior centro de ensino e cuidado de oftalmologia do Sul do país.</p>
+    <div style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 24px">
+      <article style="flex: 1 1 220px; box-sizing: border-box; background: #F5F0E7; border-radius: 28px; padding: 36px 34px 40px">
+        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">PILAR 1</p>
+        <h3 style="margin: 0 0 12px; font-size: 22px; font-weight: 500; line-height: 1.25">Hospitais e clínicas</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.65">Rede assistencial de alta performance, com quatro hospitais e clínicas integradas no modelo Hub &amp; Spoke.</p>
       </article>
-      <article style="flex: 1 1 360px; background: #F5F0E7; border-radius: 28px; padding: 40px 40px 44px">
-        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">ALTO PADRÃO</p>
-        <h3 style="margin: 0 0 14px; font-size: 24px; font-weight: 500; line-height: 1.25">São Pietro Prime Day</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.7">Hospital de alto padrão para procedimentos de baixa e média complexidade.</p>
+      <article style="flex: 1 1 220px; box-sizing: border-box; background: #1C2A44; color: #FFFFFF; border-radius: 28px; padding: 36px 34px 40px">
+        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #E7DBC6">PILAR 2</p>
+        <h3 style="margin: 0 0 12px; font-size: 22px; font-weight: 500; line-height: 1.25">Operações Senior Living</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.65; font-weight: 300">Projetos inovadores de moradia e assistência contínua voltados à longevidade e ao público sênior.</p>
       </article>
-      <article style="flex: 1 1 360px; background: #F5F0E7; border-radius: 28px; padding: 40px 40px 44px">
-        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">PRESENÇA NO RS</p>
-        <h3 style="margin: 0 0 14px; font-size: 24px; font-weight: 500; line-height: 1.25">Unidades de atendimento</h3>
-        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px">
-          <li style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-size: 14px">Porto Alegre</li>
-          <li style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-size: 14px">Canoas</li>
-          <li style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-size: 14px">São Leopoldo</li>
-          <li style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-size: 14px">Gravataí</li>
-          <li style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-size: 14px">Xangri-Lá</li>
-        </ul>
+      <article style="flex: 1 1 220px; box-sizing: border-box; background: #F5F0E7; border-radius: 28px; padding: 36px 34px 40px">
+        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">PILAR 3</p>
+        <h3 style="margin: 0 0 12px; font-size: 22px; font-weight: 500; line-height: 1.25">Ensino e pesquisa</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.65">Governança acadêmica focada em resultados, com residência médica e formação técnica.</p>
+      </article>
+      <article style="flex: 1 1 220px; box-sizing: border-box; background: #F5F0E7; border-radius: 28px; padding: 36px 34px 40px">
+        <p style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">PILAR 4</p>
+        <h3 style="margin: 0 0 12px; font-size: 22px; font-weight: 500; line-height: 1.25">Braço social</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.65">Operação de impacto que democratiza o acesso à saúde, sustentada por parcerias estratégicas.</p>
       </article>
     </div>
 
@@ -295,9 +386,9 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 
     <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
       <div style="flex: 1 1 420px; background: #F5F0E7; border-radius: 32px; padding: 52px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
-        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">PARA ORGANIZAÇÕES</p>
-        <h3 style="margin: 0; font-size: 30px; font-weight: 500; line-height: 1.2">Gestão em saúde</h3>
-        <p style="margin: 0; font-size: 17px; line-height: 1.7">O Grupo São Pietro atua na gestão de serviços em saúde, de hospitais e clínicas a senior living, in loco ou por meio de consultorias. Também desenvolve projetos customizados, fornecendo desde profissionais médicos, de enfermagem e de secretariado até os insumos necessários para os procedimentos.</p>
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; font-weight: 500; color: #7A6644">RECONHECIMENTOS DO GRUPO</p>
+        <h3 style="margin: 0; font-size: 30px; font-weight: 500; line-height: 1.2">Compromisso que transforma, conquistas que comprovam</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7">A rede de hospitais e clínicas do Grupo São Pietro é acreditada pela ONA e certificada pelo Great Place to Work. É esse padrão de qualidade e de gestão de pessoas que levamos para cada residência.</p>
         <a href="https://saopietro.com.br/" class="sp-btn" style="align-self: flex-start; margin-top: 10px; background: #1C2A44; color: #FFFFFF; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">CONHEÇA O GRUPO SÃO PIETRO</a>
       </div>
       <div style="flex: 1 1 420px; min-height: 420px; border-radius: 32px; overflow: hidden; position: relative">
@@ -311,14 +402,13 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 <section id="contato" class="sp-dark" style="background: #1C2A44; color: #FFFFFF; padding: 110px 24px">
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
     <div style="flex: 1.3 1 460px">
-      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">AGENDE UMA VISITA</p>
-      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(62px, 6.8vw, 100px); line-height: 1; color: #E7DBC6">Venha nos conhecer</h2>
-      <p style="margin: 26px 0 0; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 520px">Visite uma de nossas residências e sinta, pessoalmente, o cuidado São Pietro Sênior.</p>
+      <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; color: #E7DBC6">PARA INCORPORADORAS</p>
+      <h2 style="margin: 0; font-family: 'Abuget', cursive; font-weight: 400; font-size: clamp(62px, 6.8vw, 100px); line-height: 1; color: #E7DBC6">Vamos construir juntos?</h2>
+      <p style="margin: 26px 0 0; font-size: 18px; line-height: 1.65; font-weight: 300; max-width: 520px">Conte para a gente sobre o seu projeto e descubra como a operação São Pietro Sênior pode fazer parte dele.</p>
     </div>
     <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
-      <a href="https://wa.me/5551996046939" class="sp-btn" style="display: inline-flex; justify-content: center; align-items: center; gap: 12px; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>AGENDAR PELO WHATSAPP</a>
-      <a href="index.html" style="display: inline-flex; justify-content: center; border: 1px solid #E7DBC6; color: #FFFFFF; text-decoration: none; padding: 17px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">CONHEÇA AS RESIDÊNCIAS</a>
-      <p style="margin: 6px 0 0; text-align: center; font-size: 15px; font-weight: 300">(51) 99604-6939 · atendimento@saopietrosenior.com.br</p>
+      <a href="parcerias.html#contato" class="sp-btn" style="display: inline-flex; justify-content: center; align-items: center; background: #E7DBC6; color: #1C2A44; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">SEJA UM PARCEIRO</a>
+      <a href="parcerias.html#modelo" style="display: inline-flex; justify-content: center; border: 1px solid #E7DBC6; color: #FFFFFF; text-decoration: none; padding: 17px 30px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em">VER O MODELO DE NEGÓCIO</a>
     </div>
   </div>
 </section>
@@ -327,34 +417,38 @@ input::placeholder,textarea::placeholder{color:#6A7284}
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px">
     <div style="flex: 1.3 1 300px">
       <img src="assets/logo-cor-c492cf.png" alt="São Pietro Sênior" style="height: 72px; width: auto; display: block">
-      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 320px">Longevidade com propósito.</p>
+      <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5; max-width: 340px">A primeira operadora de Senior Living e Independent Living do Brasil.</p>
       <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #4B5468">Uma empresa do <a href="https://saopietro.com.br/">Grupo São Pietro</a>.</p>
     </div>
     <div style="flex: 1 1 220px; font-size: 15px; line-height: 1.6">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">RESIDÊNCIAS</h3>
       <p style="margin: 0 0 14px"><a href="residencias.html#moinhos" style="font-weight: 500">Moinhos de Vento</a><br>R. Gonçalo de Carvalho, 347<br>Porto Alegre · RS</p>
       <p style="margin: 0 0 14px"><a href="residencias.html#tres-figueiras" style="font-weight: 500">Três Figueiras</a><br>R. Carlos Huber, 173<br>Porto Alegre · RS</p>
-      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela · RS e Camboriú · SC</p>
+      <p style="margin: 0"><strong style="font-weight: 500">Atrium</strong><br>Canela e Litoral Norte · RS</p>
     </div>
     <div style="flex: 0.8 1 160px; font-size: 15px">
       <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">NAVEGUE</h3>
       <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
         <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="parcerias.html">Parcerias</a></li>
         <li><a href="residencias.html">Residências</a></li>
-        <li><a href="cuidado.html">Níveis de cuidado</a></li>
+        <li><a href="operacao.html">Operação</a></li>
         <li><a href="experiencias.html">Experiências</a></li>
         <li><a href="duvidas.html">Dúvidas</a></li>
+        <li><a href="agendar-visita.html">Agendar visita</a></li>
         <li><a href="https://www.instagram.com/saopietrosenior/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
     <div style="flex: 1.2 1 260px; font-size: 15px; line-height: 1.6">
-      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
-      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Seu talento merece o lugar certo.</p>
+      <h3 style="margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">PARA INCORPORADORAS</h3>
+      <p style="margin: 0 0 14px; font-size: 18px; line-height: 1.4">Tem um projeto para o público sênior?</p>
+      <p style="margin: 0 0 28px"><a href="parcerias.html#contato" style="font-weight: 500">Fale com a nossa equipe de parcerias →</a></p>
+      <h3 style="margin: 0 0 12px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em">TRABALHE CONOSCO</h3>
       <p style="margin: 0">Envie seu currículo para<br><a href="mailto:vagas@saopietro.com.br" style="font-weight: 500">vagas@saopietro.com.br</a></p>
     </div>
   </div>
   <div style="max-width: 1240px; margin: 64px auto 0; padding-top: 28px; border-top: 1px solid #E2DACB; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5468">
-    <span>São Pietro Sênior · Operadora de Senior Living · © 2026 · Todos os direitos reservados</span>
+    <span>São Pietro Sênior · Operadora de Senior Living e Independent Living · © 2026 · Todos os direitos reservados</span>
     <a href="politica-de-privacidade.html">Política de privacidade</a>
   </div>
 </footer>
@@ -367,7 +461,7 @@ input::placeholder,textarea::placeholder{color:#6A7284}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { scrolled: false, menu: false };
+    this.state = { scrolled: false, menu: false, sub: false };
   }
   componentDidMount() {
     this._onScroll = (e) => {
@@ -379,13 +473,20 @@ class Component extends DCLogic {
     window.addEventListener('scroll', this._onScroll, { passive: true });
     document.addEventListener('scroll', this._onScroll, { passive: true, capture: true });
     this._onScroll();
+    this._onDoc = (e) => { if (!this.state.sub) return; const t = e.target; if (t && t.closest && t.closest('.sp-dd')) return; this.setState({ sub: false }); };
+    document.addEventListener('click', this._onDoc);
   }
   componentWillUnmount() {
     window.removeEventListener('scroll', this._onScroll);
     document.removeEventListener('scroll', this._onScroll, { capture: true });
+    document.removeEventListener('click', this._onDoc);
   }
+
   renderVals() {
-    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), };
+
+    return { scrollClass: (this.state.scrolled ? 'is-scrolled' : ''), menuOpen: !!this.state.menu, menuClosed: !this.state.menu, menuExpanded: this.state.menu ? 'true' : 'false', menuLabel: this.state.menu ? 'Fechar menu' : 'Abrir menu', menuClass: this.state.menu ? 'is-open' : '', toggleMenu: () => this.setState({ menu: !this.state.menu }), subClass: this.state.sub ? 'is-open' : '', subExpanded: this.state.sub ? 'true' : 'false', toggleSub: () => this.setState({ sub: !this.state.sub }),
+
+    };
   }
 }
 DCStart(Component);
