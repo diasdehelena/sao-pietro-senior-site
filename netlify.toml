@@ -5,3 +5,13 @@
   from = "/cuidado.html"
   to = "/operacao.html"
   status = 301
+
+[[redirects]]
+  from = "/agendar-visita.html"
+  to = "/contato.html"
+  status = 301
+
+[[redirects]]
+  from = "/duvidas.html"
+  to = "/contato.html"
+  status = 301
